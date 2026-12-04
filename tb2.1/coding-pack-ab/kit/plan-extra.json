@@ -1,0 +1,100 @@
+{
+"6": [
+{
+"task": "sam-cell-seg",
+"attempt": 2
+},
+{
+"task": "mteb-retrieve",
+"attempt": 1
+},
+{
+"task": "mteb-retrieve",
+"attempt": 2
+},
+{
+"task": "mteb-retrieve",
+"attempt": 3
+},
+{
+"task": "largest-eigenval",
+"attempt": 3
+},
+{
+"task": "bn-fit-modify",
+"attempt": 1
+},
+{
+"task": "bn-fit-modify",
+"attempt": 2
+},
+{
+"task": "bn-fit-modify",
+"attempt": 3
+}
+],
+"8": [
+{
+"task": "sam-cell-seg",
+"attempt": 3
+},
+{
+"task": "modernize-scientific-stack",
+"attempt": 1
+},
+{
+"task": "modernize-scientific-stack",
+"attempt": 2
+},
+{
+"task": "modernize-scientific-stack",
+"attempt": 3
+},
+{
+"task": "nginx-request-logging",
+"attempt": 1
+},
+{
+"task": "nginx-request-logging",
+"attempt": 2
+},
+{
+"task": "nginx-request-logging",
+"attempt": 3
+}
+],
+"1": [
+{
+"task": "compile-compcert",
+"attempt": 3
+},
+{
+"task": "compile-compcert",
+"attempt": 2,
+"arms": [
+"cp"
+]
+}
+],
+"2": [
+{
+"task": "sam-cell-seg",
+"attempt": 1,
+"arms": [
+"base"
+]
+},
+{
+"task": "configure-git-webserver",
+"attempt": 1
+},
+{
+"task": "configure-git-webserver",
+"attempt": 2
+},
+{
+"task": "configure-git-webserver",
+"attempt": 3
+}
+]
+}

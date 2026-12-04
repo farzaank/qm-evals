@@ -1,0 +1,9 @@
+{"box": "1", "job": "opus-qm-base__a1__gcode-to-text", "outcome": "fail", "verifier_enospc": false, "agent_enospc": 0, "verifier": "1 failed, 1 passed"}
+{"box": "1", "job": "opus-qm-cp__a1__dna-assembly", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "1", "job": "opus-qm-base__a1__dna-assembly", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "1", "job": "opus-qm-base__a2__dna-assembly", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "1", "job": "opus-qm-cp__a2__gcode-to-text", "outcome": "fail", "verifier_enospc": false, "agent_enospc": 0, "verifier": "1 failed, 1 passed"}
+{"box": "1", "job": "opus-qm-cp__a2__dna-assembly", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "1", "job": "opus-qm-cp__a3__dna-assembly", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "1", "job": "opus-qm-base__a3__dna-assembly", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "1", "job": "opus-qm-base__a3__gcode-to-text", "outcome": "fail", "verifier_enospc": false, "agent_enospc": 0, "verifier": "1 failed, 1 passed"}

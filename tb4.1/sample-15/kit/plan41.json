@@ -1,0 +1,227 @@
+{
+ "01": {
+  "maxtrials": 3,
+  "oracle": true,
+  "units": [
+   {
+    "task": "html-js-filter",
+    "arms": [
+     "cc",
+     "cp",
+     "base"
+    ],
+    "attempt": 1
+   }
+  ]
+ },
+ "02": {
+  "maxtrials": 3,
+  "oracle": true,
+  "units": [
+   {
+    "task": "sound-change-cascade",
+    "arms": [
+     "cp",
+     "base",
+     "cc"
+    ],
+    "attempt": 1
+   }
+  ]
+ },
+ "03": {
+  "maxtrials": 3,
+  "oracle": true,
+  "units": [
+   {
+    "task": "telecom-entity-resolution",
+    "arms": [
+     "base",
+     "cc",
+     "cp"
+    ],
+    "attempt": 1
+   }
+  ]
+ },
+ "04": {
+  "maxtrials": 3,
+  "oracle": true,
+  "units": [
+   {
+    "task": "retro-console-soc",
+    "arms": [
+     "cc",
+     "cp",
+     "base"
+    ],
+    "attempt": 1
+   }
+  ]
+ },
+ "05": {
+  "maxtrials": 3,
+  "oracle": true,
+  "units": [
+   {
+    "task": "wal-recovery-ordering",
+    "arms": [
+     "cp",
+     "base",
+     "cc"
+    ],
+    "attempt": 1
+   }
+  ]
+ },
+ "06": {
+  "maxtrials": 3,
+  "oracle": true,
+  "units": [
+   {
+    "task": "vba-userform-port",
+    "arms": [
+     "base",
+     "cc",
+     "cp"
+    ],
+    "attempt": 1
+   }
+  ]
+ },
+ "07": {
+  "maxtrials": 3,
+  "oracle": true,
+  "units": [
+   {
+    "task": "batched-eval-parity",
+    "arms": [
+     "cc",
+     "cp",
+     "base"
+    ],
+    "attempt": 1
+   }
+  ]
+ },
+ "08": {
+  "maxtrials": 3,
+  "oracle": true,
+  "units": [
+   {
+    "task": "layout-config-recreation2",
+    "arms": [
+     "cp",
+     "base",
+     "cc"
+    ],
+    "attempt": 1
+   }
+  ]
+ },
+ "09": {
+  "maxtrials": 3,
+  "oracle": true,
+  "units": [
+   {
+    "task": "coq-block-bound",
+    "arms": [
+     "base",
+     "cc",
+     "cp"
+    ],
+    "attempt": 1
+   }
+  ]
+ },
+ "10": {
+  "maxtrials": 3,
+  "oracle": true,
+  "units": [
+   {
+    "task": "ks-solver-cpp",
+    "arms": [
+     "cc",
+     "cp",
+     "base"
+    ],
+    "attempt": 1
+   }
+  ]
+ },
+ "11": {
+  "maxtrials": 3,
+  "oracle": true,
+  "units": [
+   {
+    "task": "fin-saccr-rwa",
+    "arms": [
+     "cp",
+     "base",
+     "cc"
+    ],
+    "attempt": 1
+   }
+  ]
+ },
+ "12": {
+  "maxtrials": 3,
+  "oracle": true,
+  "units": [
+   {
+    "task": "roy-polymorph-cn",
+    "arms": [
+     "base",
+     "cc",
+     "cp"
+    ],
+    "attempt": 1
+   }
+  ]
+ },
+ "13": {
+  "maxtrials": 3,
+  "oracle": true,
+  "units": [
+   {
+    "task": "sglang-qwen-burst",
+    "arms": [
+     "cc",
+     "cp",
+     "base"
+    ],
+    "attempt": 1
+   }
+  ]
+ },
+ "14": {
+  "maxtrials": 3,
+  "oracle": true,
+  "units": [
+   {
+    "task": "intrastat-meldung",
+    "arms": [
+     "cp",
+     "base",
+     "cc"
+    ],
+    "attempt": 1
+   }
+  ]
+ },
+ "15": {
+  "maxtrials": 3,
+  "oracle": true,
+  "units": [
+   {
+    "task": "freecad-spring-clip",
+    "arms": [
+     "base",
+     "cc",
+     "cp"
+    ],
+    "attempt": 1
+   }
+  ]
+ }
+}

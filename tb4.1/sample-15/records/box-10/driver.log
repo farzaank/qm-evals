@@ -1,0 +1,12 @@
+[19:42:56] box 10: 1 units, 4 trials to run, 0 already done
+[19:43:04] oracle__a1__ks-solver-cpp: infra in 0.1m (Docker compose command failed for environment ks-solver-cpp. Command: docker compose --project-name ks-solver-cpp__vugadat__env --project-directory /home/user/w)
+[19:43:54] oracle__a1__ks-solver-cpp__r1: infra in 0.1m (Docker compose command failed for environment ks-solver-cpp. Command: docker compose --project-name ks-solver-cpp__jkpbk4x__env --project-directory /home/user/w)
+[19:44:43] oracle__a1__ks-solver-cpp__r2: error in 0.1m (Docker compose command failed for environment ks-solver-cpp. Command: docker compose --project-name ks-solver-cpp__ez4seqj__env --project-directory /home/user/w)
+[19:45:00] ks-solver-cpp: reference solution did not pass on this box, arms not started
+[19:45:02] ALL DONE
+[19:46:56] box 10: 1 units, 4 trials to run, 0 already done
+[19:49:23] oracle__a1__ks-solver-cpp: pass in 2.4m
+[20:07:20] opus-qm-cp__a1__ks-solver-cpp: fail in 7.5m
+[20:15:55] opus-qm-base__a1__ks-solver-cpp: fail in 8.6m
+[20:18:12] opus-claude-code__a1__ks-solver-cpp: fail in 18.7m
+[20:18:12] ALL DONE

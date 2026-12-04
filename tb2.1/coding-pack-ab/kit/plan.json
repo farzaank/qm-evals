@@ -1,0 +1,802 @@
+{
+"1": [
+{
+"task": "regex-chess",
+"attempt": 1,
+"t": 0
+},
+{
+"task": "train-fasttext",
+"attempt": 1,
+"t": 0
+},
+{
+"task": "gcode-to-text",
+"attempt": 1,
+"t": 66
+},
+{
+"task": "mcmc-sampling-stan",
+"attempt": 1,
+"t": 71
+},
+{
+"task": "mcmc-sampling-stan",
+"attempt": 2,
+"t": 88
+},
+{
+"task": "mcmc-sampling-stan",
+"attempt": 3,
+"t": 105
+},
+{
+"task": "dna-assembly",
+"attempt": 1,
+"t": 122
+},
+{
+"task": "gcode-to-text",
+"attempt": 2,
+"t": 122
+},
+{
+"task": "gcode-to-text",
+"attempt": 3,
+"t": 122
+},
+{
+"task": "dna-assembly",
+"attempt": 2,
+"t": 124
+},
+{
+"task": "dna-assembly",
+"attempt": 3,
+"t": 127
+}
+],
+"2": [
+{
+"task": "regex-chess",
+"attempt": 2,
+"t": 0
+},
+{
+"task": "train-fasttext",
+"attempt": 2,
+"t": 0
+},
+{
+"task": "cobol-modernization",
+"attempt": 1,
+"t": 66
+},
+{
+"task": "cobol-modernization",
+"attempt": 2,
+"t": 71
+},
+{
+"task": "cobol-modernization",
+"attempt": 3,
+"t": 71
+},
+{
+"task": "mailman",
+"attempt": 1,
+"t": 80
+},
+{
+"task": "mailman",
+"attempt": 2,
+"t": 86
+},
+{
+"task": "mailman",
+"attempt": 3,
+"t": 86
+},
+{
+"task": "llm-inference-batching-scheduler",
+"attempt": 1,
+"t": 89
+},
+{
+"task": "llm-inference-batching-scheduler",
+"attempt": 2,
+"t": 94
+},
+{
+"task": "llm-inference-batching-scheduler",
+"attempt": 3,
+"t": 94
+},
+{
+"task": "path-tracing-reverse",
+"attempt": 1,
+"t": 96
+},
+{
+"task": "overfull-hbox",
+"attempt": 1,
+"t": 102
+},
+{
+"task": "path-tracing-reverse",
+"attempt": 2,
+"t": 102
+},
+{
+"task": "path-tracing-reverse",
+"attempt": 3,
+"t": 108
+},
+{
+"task": "overfull-hbox",
+"attempt": 2,
+"t": 108
+},
+{
+"task": "path-tracing",
+"attempt": 1,
+"t": 113
+},
+{
+"task": "overfull-hbox",
+"attempt": 3,
+"t": 114
+},
+{
+"task": "path-tracing",
+"attempt": 2,
+"t": 118
+},
+{
+"task": "path-tracing",
+"attempt": 3,
+"t": 120
+},
+{
+"task": "sqlite-db-truncate",
+"attempt": 1,
+"t": 120
+},
+{
+"task": "sqlite-db-truncate",
+"attempt": 2,
+"t": 122
+},
+{
+"task": "sqlite-db-truncate",
+"attempt": 3,
+"t": 123
+}
+],
+"3": [
+{
+"task": "regex-chess",
+"attempt": 3,
+"t": 0
+},
+{
+"task": "train-fasttext",
+"attempt": 3,
+"t": 0
+},
+{
+"task": "pytorch-model-cli",
+"attempt": 1,
+"t": 66
+},
+{
+"task": "torch-pipeline-parallelism",
+"attempt": 1,
+"t": 71
+},
+{
+"task": "torch-pipeline-parallelism",
+"attempt": 2,
+"t": 85
+},
+{
+"task": "torch-pipeline-parallelism",
+"attempt": 3,
+"t": 99
+},
+{
+"task": "large-scale-text-editing",
+"attempt": 1,
+"t": 112
+},
+{
+"task": "pytorch-model-cli",
+"attempt": 2,
+"t": 112
+},
+{
+"task": "pytorch-model-cli",
+"attempt": 3,
+"t": 112
+},
+{
+"task": "large-scale-text-editing",
+"attempt": 2,
+"t": 117
+},
+{
+"task": "large-scale-text-editing",
+"attempt": 3,
+"t": 118
+},
+{
+"task": "sanitize-git-repo",
+"attempt": 1,
+"t": 118
+},
+{
+"task": "sanitize-git-repo",
+"attempt": 2,
+"t": 121
+},
+{
+"task": "sanitize-git-repo",
+"attempt": 3,
+"t": 121
+}
+],
+"4": [
+{
+"task": "install-windows-3.11",
+"attempt": 1,
+"t": 0
+},
+{
+"task": "winning-avg-corewars",
+"attempt": 1,
+"t": 0
+},
+{
+"task": "winning-avg-corewars",
+"attempt": 2,
+"t": 58
+},
+{
+"task": "make-mips-interpreter",
+"attempt": 1,
+"t": 62
+},
+{
+"task": "make-mips-interpreter",
+"attempt": 2,
+"t": 62
+},
+{
+"task": "make-mips-interpreter",
+"attempt": 3,
+"t": 80
+},
+{
+"task": "tune-mjcf",
+"attempt": 1,
+"t": 80
+},
+{
+"task": "tune-mjcf",
+"attempt": 2,
+"t": 89
+},
+{
+"task": "tune-mjcf",
+"attempt": 3,
+"t": 97
+},
+{
+"task": "cancel-async-tasks",
+"attempt": 1,
+"t": 98
+},
+{
+"task": "cancel-async-tasks",
+"attempt": 2,
+"t": 103
+},
+{
+"task": "cancel-async-tasks",
+"attempt": 3,
+"t": 106
+},
+{
+"task": "pytorch-model-recovery",
+"attempt": 1,
+"t": 108
+},
+{
+"task": "pytorch-model-recovery",
+"attempt": 2,
+"t": 111
+},
+{
+"task": "pytorch-model-recovery",
+"attempt": 3,
+"t": 112
+},
+{
+"task": "raman-fitting",
+"attempt": 1,
+"t": 115
+},
+{
+"task": "raman-fitting",
+"attempt": 2,
+"t": 116
+},
+{
+"task": "raman-fitting",
+"attempt": 3,
+"t": 117
+},
+{
+"task": "feal-differential-cryptanalysis",
+"attempt": 1,
+"t": 119
+},
+{
+"task": "feal-differential-cryptanalysis",
+"attempt": 2,
+"t": 120
+},
+{
+"task": "feal-differential-cryptanalysis",
+"attempt": 3,
+"t": 121
+}
+],
+"5": [
+{
+"task": "install-windows-3.11",
+"attempt": 2,
+"t": 0
+},
+{
+"task": "winning-avg-corewars",
+"attempt": 3,
+"t": 0
+},
+{
+"task": "make-doom-for-mips",
+"attempt": 1,
+"t": 58
+},
+{
+"task": "make-doom-for-mips",
+"attempt": 2,
+"t": 62
+},
+{
+"task": "make-doom-for-mips",
+"attempt": 3,
+"t": 62
+},
+{
+"task": "video-processing",
+"attempt": 1,
+"t": 79
+},
+{
+"task": "video-processing",
+"attempt": 2,
+"t": 84
+},
+{
+"task": "video-processing",
+"attempt": 3,
+"t": 84
+},
+{
+"task": "build-cython-ext",
+"attempt": 1,
+"t": 89
+},
+{
+"task": "build-cython-ext",
+"attempt": 2,
+"t": 93
+},
+{
+"task": "build-cython-ext",
+"attempt": 3,
+"t": 93
+},
+{
+"task": "headless-terminal",
+"attempt": 1,
+"t": 95
+},
+{
+"task": "headless-terminal",
+"attempt": 2,
+"t": 100
+},
+{
+"task": "headless-terminal",
+"attempt": 3,
+"t": 100
+},
+{
+"task": "write-compressor",
+"attempt": 1,
+"t": 102
+},
+{
+"task": "gpt2-codegolf",
+"attempt": 1,
+"t": 106
+},
+{
+"task": "gpt2-codegolf",
+"attempt": 2,
+"t": 112
+},
+{
+"task": "gpt2-codegolf",
+"attempt": 3,
+"t": 118
+},
+{
+"task": "write-compressor",
+"attempt": 2,
+"t": 124
+},
+{
+"task": "write-compressor",
+"attempt": 3,
+"t": 124
+}
+],
+"6": [
+{
+"task": "install-windows-3.11",
+"attempt": 3,
+"t": 0
+},
+{
+"task": "schemelike-metacircular-eval",
+"attempt": 1,
+"t": 0
+},
+{
+"task": "schemelike-metacircular-eval",
+"attempt": 2,
+"t": 52
+},
+{
+"task": "adaptive-rejection-sampler",
+"attempt": 1,
+"t": 62
+},
+{
+"task": "adaptive-rejection-sampler",
+"attempt": 2,
+"t": 62
+},
+{
+"task": "adaptive-rejection-sampler",
+"attempt": 3,
+"t": 79
+},
+{
+"task": "model-extraction-relu-logits",
+"attempt": 1,
+"t": 79
+},
+{
+"task": "model-extraction-relu-logits",
+"attempt": 2,
+"t": 91
+},
+{
+"task": "model-extraction-relu-logits",
+"attempt": 3,
+"t": 96
+},
+{
+"task": "financial-document-processor",
+"attempt": 1,
+"t": 104
+},
+{
+"task": "chess-best-move",
+"attempt": 1,
+"t": 108
+},
+{
+"task": "financial-document-processor",
+"attempt": 2,
+"t": 110
+},
+{
+"task": "chess-best-move",
+"attempt": 2,
+"t": 112
+},
+{
+"task": "financial-document-processor",
+"attempt": 3,
+"t": 115
+},
+{
+"task": "chess-best-move",
+"attempt": 3,
+"t": 117
+},
+{
+"task": "feal-linear-cryptanalysis",
+"attempt": 1,
+"t": 120
+},
+{
+"task": "feal-linear-cryptanalysis",
+"attempt": 2,
+"t": 120
+},
+{
+"task": "feal-linear-cryptanalysis",
+"attempt": 3,
+"t": 121
+},
+{
+"task": "protein-assembly",
+"attempt": 1,
+"t": 123
+},
+{
+"task": "protein-assembly",
+"attempt": 2,
+"t": 126
+},
+{
+"task": "protein-assembly",
+"attempt": 3,
+"t": 128
+}
+],
+"7": [
+{
+"task": "extract-moves-from-video",
+"attempt": 1,
+"t": 0
+},
+{
+"task": "extract-moves-from-video",
+"attempt": 2,
+"t": 0
+},
+{
+"task": "schemelike-metacircular-eval",
+"attempt": 3,
+"t": 0
+},
+{
+"task": "extract-moves-from-video",
+"attempt": 3,
+"t": 40
+},
+{
+"task": "largest-eigenval",
+"attempt": 1,
+"t": 40
+},
+{
+"task": "sam-cell-seg",
+"attempt": 1,
+"t": 52
+},
+{
+"task": "largest-eigenval",
+"attempt": 2,
+"t": 81
+},
+{
+"task": "sam-cell-seg",
+"attempt": 2,
+"t": 82
+},
+{
+"task": "largest-eigenval",
+"attempt": 3,
+"t": 92
+},
+{
+"task": "mteb-retrieve",
+"attempt": 1,
+"t": 104
+},
+{
+"task": "mteb-retrieve",
+"attempt": 2,
+"t": 109
+},
+{
+"task": "sam-cell-seg",
+"attempt": 3,
+"t": 113
+},
+{
+"task": "mteb-retrieve",
+"attempt": 3,
+"t": 114
+},
+{
+"task": "modernize-scientific-stack",
+"attempt": 1,
+"t": 119
+},
+{
+"task": "modernize-scientific-stack",
+"attempt": 2,
+"t": 122
+},
+{
+"task": "modernize-scientific-stack",
+"attempt": 3,
+"t": 126
+}
+],
+"8": [
+{
+"task": "caffe-cifar-10",
+"attempt": 1,
+"t": 0
+},
+{
+"task": "caffe-cifar-10",
+"attempt": 2,
+"t": 42
+},
+{
+"task": "torch-tensor-parallelism",
+"attempt": 1,
+"t": 83
+},
+{
+"task": "torch-tensor-parallelism",
+"attempt": 2,
+"t": 95
+},
+{
+"task": "torch-tensor-parallelism",
+"attempt": 3,
+"t": 107
+},
+{
+"task": "code-from-image",
+"attempt": 1,
+"t": 119
+},
+{
+"task": "code-from-image",
+"attempt": 2,
+"t": 119
+},
+{
+"task": "code-from-image",
+"attempt": 3,
+"t": 119
+},
+{
+"task": "dna-insert",
+"attempt": 1,
+"t": 122
+},
+{
+"task": "dna-insert",
+"attempt": 2,
+"t": 125
+},
+{
+"task": "dna-insert",
+"attempt": 3,
+"t": 127
+}
+],
+"9": [
+{
+"task": "caffe-cifar-10",
+"attempt": 3,
+"t": 0
+},
+{
+"task": "compile-compcert",
+"attempt": 1,
+"t": 42
+},
+{
+"task": "query-optimize",
+"attempt": 1,
+"t": 42
+},
+{
+"task": "query-optimize",
+"attempt": 2,
+"t": 66
+},
+{
+"task": "compile-compcert",
+"attempt": 2,
+"t": 73
+},
+{
+"task": "query-optimize",
+"attempt": 3,
+"t": 91
+},
+{
+"task": "compile-compcert",
+"attempt": 3,
+"t": 105
+},
+{
+"task": "configure-git-webserver",
+"attempt": 1,
+"t": 116
+},
+{
+"task": "configure-git-webserver",
+"attempt": 2,
+"t": 120
+},
+{
+"task": "configure-git-webserver",
+"attempt": 3,
+"t": 124
+}
+],
+"10": [
+{
+"task": "filter-js-from-html",
+"attempt": 1,
+"t": 0
+},
+{
+"task": "filter-js-from-html",
+"attempt": 2,
+"t": 39
+},
+{
+"task": "filter-js-from-html",
+"attempt": 3,
+"t": 78
+},
+{
+"task": "bn-fit-modify",
+"attempt": 1,
+"t": 116
+},
+{
+"task": "bn-fit-modify",
+"attempt": 2,
+"t": 116
+},
+{
+"task": "bn-fit-modify",
+"attempt": 3,
+"t": 116
+},
+{
+"task": "nginx-request-logging",
+"attempt": 1,
+"t": 120
+},
+{
+"task": "nginx-request-logging",
+"attempt": 2,
+"t": 120
+},
+{
+"task": "nginx-request-logging",
+"attempt": 3,
+"t": 120
+}
+]
+}

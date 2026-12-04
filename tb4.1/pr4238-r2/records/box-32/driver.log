@@ -1,0 +1,25 @@
+[18:36:19] box 32: 2 units, 3 trials to run, 0 already done
+[18:44:11] oracle__a1__retro-console-soc: pass in 7.9m
+[18:44:13] opus-qm-cp3__a1__retro-console-soc: infra in 0.0m (no result.json: Invalid kwargs for agent 'frontier-qm':
+  Unknown option 'turn_wall_clock_ms'.
+See harbor agent schema full_agents:FrontierQmPack3 for available)
+[18:44:33] opus-qm-cp3__a2__retro-console-soc: infra in 0.0m (no result.json: Invalid kwargs for agent 'frontier-qm':
+  Unknown option 'turn_wall_clock_ms'.
+See harbor agent schema full_agents:FrontierQmPack3 for available)
+[18:45:01] opus-qm-cp3__a1__retro-console-soc__r1: infra in 0.0m (no result.json: Invalid kwargs for agent 'frontier-qm':
+  Unknown option 'turn_wall_clock_ms'.
+See harbor agent schema full_agents:FrontierQmPack3 for available)
+[18:45:21] opus-qm-cp3__a2__retro-console-soc__r1: infra in 0.0m (no result.json: Invalid kwargs for agent 'frontier-qm':
+  Unknown option 'turn_wall_clock_ms'.
+See harbor agent schema full_agents:FrontierQmPack3 for available)
+[18:45:47] opus-qm-cp3__a1__retro-console-soc__r2: error in 0.0m (no result.json: Invalid kwargs for agent 'frontier-qm':
+  Unknown option 'turn_wall_clock_ms'.
+See harbor agent schema full_agents:FrontierQmPack3 for available)
+[18:46:07] opus-qm-cp3__a2__retro-console-soc__r2: error in 0.0m (no result.json: Invalid kwargs for agent 'frontier-qm':
+  Unknown option 'turn_wall_clock_ms'.
+See harbor agent schema full_agents:FrontierQmPack3 for available)
+[18:46:08] ALL DONE
+[19:06:41] box 32: 2 units, 2 trials to run, 1 already done
+[19:56:52] opus-qm-cp3__a1__retro-console-soc: pass in 50.2m
+[20:18:45] opus-qm-cp3__a2__retro-console-soc: pass in 71.7m
+[20:18:46] ALL DONE

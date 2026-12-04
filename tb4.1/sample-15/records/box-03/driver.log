@@ -1,0 +1,8 @@
+[19:49:20] box 03: 1 units, 4 trials to run, 0 already done
+[19:49:50] box 03: 1 units, 4 trials to run, 0 already done
+[19:53:50] oracle__a1__telecom-entity-resolution: pass in 4.0m
+[20:06:09] opus-claude-code__a1__telecom-entity-resolution: infra in 6.4m (Agent setup timed out after 360.0 seconds)
+[20:42:46] opus-qm-cp__a1__telecom-entity-resolution: pass in 42.6m
+[21:07:37] opus-claude-code__a1__telecom-entity-resolution__r1: pass in 60.7m
+[22:47:26] opus-qm-base__a1__telecom-entity-resolution: pass in 168.0m
+[22:47:27] ALL DONE

@@ -1,0 +1,2 @@
+{"at":"2026-12-03T02:05:28.737Z","trial":"fin-saccr-rwa__v6sVUvT","cell":"opus-qm-cp2","attempt":1,"harness":"qm","model":"anthropic:claude-opus-5-5","models":["anthropic:claude-opus-5-5","anthropic:claude-haiku-5-5","anthropic:claude-sonnet-5-5"],"job":"opus-qm-cp2__a1__fin-saccr-rwa"}
+{"at":"2026-12-03T02:05:48.646Z","trial":"fin-saccr-rwa__yWmyM6E","cell":"opus-qm-cp2","attempt":2,"harness":"qm","model":"anthropic:claude-opus-5-5","models":["anthropic:claude-opus-5-5","anthropic:claude-haiku-5-5","anthropic:claude-sonnet-5-5"],"job":"opus-qm-cp2__a2__fin-saccr-rwa"}

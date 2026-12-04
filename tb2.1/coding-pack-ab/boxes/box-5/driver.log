@@ -1,0 +1,50 @@
+[02:37:04] box 5: 20 units, 40 trials to run, 0 already done
+[02:50:24] opus-qm-cp__a2__install-windows-3.11: pass in 13.2m
+[03:06:29] opus-qm-base__a2__install-windows-3.11: pass in 29.4m
+[03:06:42] opus-qm-base__a1__make-doom-for-mips: timeout in 16.2m (Agent execution timed out after 900.0 seconds)
+[03:06:48] opus-qm-cp__a1__make-doom-for-mips: timeout in 16.4m (Agent execution timed out after 900.0 seconds)
+[03:11:41] opus-qm-cp__a3__winning-avg-corewars: pass in 34.4m
+[03:20:47] opus-qm-cp__a1__video-processing: fail in 9.1m
+[03:22:53] opus-qm-base__a2__make-doom-for-mips: timeout in 16.4m (Agent execution timed out after 900.0 seconds)
+[03:22:55] opus-qm-base__a3__make-doom-for-mips: timeout in 16.1m (Agent execution timed out after 900.0 seconds)
+[03:23:01] opus-qm-cp__a2__make-doom-for-mips: timeout in 16.4m (Agent execution timed out after 900.0 seconds)
+[03:23:06] opus-qm-cp__a3__make-doom-for-mips: timeout in 16.4m (Agent execution timed out after 900.0 seconds)
+[03:27:33] opus-qm-base__a3__video-processing: fail in 4.3m
+[03:28:57] opus-qm-base__a1__video-processing: fail in 8.2m
+[03:30:38] opus-qm-cp__a3__video-processing: pass in 7.5m
+[03:32:09] opus-qm-cp__a2__video-processing: fail in 9.1m
+[03:32:27] opus-qm-base__a2__video-processing: fail in 9.5m
+[03:32:46] opus-qm-cp__a1__build-cython-ext: pass in 5.2m
+[03:35:26] opus-qm-base__a1__build-cython-ext: pass in 6.5m
+[03:36:23] opus-qm-base__a2__build-cython-ext: pass in 5.7m
+[03:37:20] opus-qm-base__a3__build-cython-ext: pass in 4.5m
+[03:38:17] opus-qm-cp__a3__build-cython-ext: pass in 5.8m
+[03:38:32] opus-qm-base__a3__winning-avg-corewars: pass in 61.2m
+[03:38:56] opus-qm-cp__a2__build-cython-ext: pass in 6.8m
+[03:39:23] opus-qm-cp__a1__headless-terminal: pass in 4.0m
+[03:40:16] opus-qm-base__a1__headless-terminal: pass in 3.9m
+[03:41:24] opus-qm-base__a2__headless-terminal: pass in 4.1m
+[03:42:01] opus-qm-cp__a3__headless-terminal: pass in 3.5m
+[03:42:07] opus-qm-cp__a1__write-compressor: pass in 2.7m
+[03:42:42] opus-qm-base__a1__write-compressor: pass in 2.4m
+[03:43:44] opus-qm-base__a2__write-compressor: pass in 2.3m
+[03:44:01] opus-qm-base__a3__headless-terminal: pass in 5.1m
+[03:44:39] opus-qm-cp__a2__write-compressor: pass in 2.6m
+[03:44:56] opus-qm-cp__a3__write-compressor: pass in 2.8m
+[03:45:02] opus-qm-cp__a2__headless-terminal: pass in 6.7m
+[03:45:26] opus-qm-base__a3__write-compressor: pass in 2.7m
+[03:46:38] opus-qm-cp__a1__gpt2-codegolf: infra in 2.0m (HE-QM-002 Postgres was not ready after 60 s)
+[03:50:33] opus-qm-base__a2__gpt2-codegolf: pass in 3.9m
+[03:54:03] opus-qm-base__a1__gpt2-codegolf: pass in 8.6m
+[03:58:53] opus-qm-cp__a1__gpt2-codegolf__r1: pass in 8.3m
+[04:03:52] opus-qm-cp__a3__gpt2-codegolf: pass in 5.0m
+[04:05:24] opus-qm-cp__a2__gpt2-codegolf: pass in 11.3m
+[04:11:46] opus-qm-base__a3__gpt2-codegolf: pass in 7.9m
+[04:11:47] ALL DONE
+[04:18:22] box 5: 1 units, 2 trials to run, 40 already done
+[04:22:08] opus-qm-base__a2__mteb-retrieve__r5: pass in 3.8m
+[04:24:31] opus-qm-cp__a2__mteb-retrieve__r5: pass in 6.0m
+[04:24:33] ALL DONE
+[04:27:16] box 5: 1 units, 1 trials to run, 42 already done
+[04:45:21] opus-qm-cp__a3__torch-pipeline-parallelism__r5: pass in 18.1m
+[04:45:22] ALL DONE

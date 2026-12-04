@@ -1,0 +1,62 @@
+{
+ "21": {
+  "maxtrials": 2,
+  "oracle": true,
+  "units": [
+   {
+    "task": "fin-saccr-rwa",
+    "arms": [
+     "new"
+    ],
+    "attempt": 1
+   },
+   {
+    "task": "fin-saccr-rwa",
+    "arms": [
+     "new"
+    ],
+    "attempt": 2
+   }
+  ]
+ },
+ "22": {
+  "maxtrials": 2,
+  "oracle": true,
+  "units": [
+   {
+    "task": "retro-console-soc",
+    "arms": [
+     "new"
+    ],
+    "attempt": 1
+   },
+   {
+    "task": "retro-console-soc",
+    "arms": [
+     "new"
+    ],
+    "attempt": 2
+   }
+  ]
+ },
+ "23": {
+  "maxtrials": 2,
+  "oracle": true,
+  "units": [
+   {
+    "task": "intrastat-meldung",
+    "arms": [
+     "new"
+    ],
+    "attempt": 1
+   },
+   {
+    "task": "intrastat-meldung",
+    "arms": [
+     "new"
+    ],
+    "attempt": 2
+   }
+  ]
+ }
+}

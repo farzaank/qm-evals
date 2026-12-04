@@ -1,0 +1,5 @@
+{"5": [{"task": "mteb-retrieve", "attempt": 2}],
+ "9": [{"task": "mteb-retrieve", "attempt": 3}],
+ "2": [{"task": "mteb-retrieve", "attempt": 1, "arms": ["base"]}, {"task": "pytorch-model-cli", "attempt": 1, "arms": ["base"]}],
+ "3": [{"task": "torch-pipeline-parallelism", "attempt": 1}, {"task": "torch-pipeline-parallelism", "attempt": 3, "arms": ["cp"]}],
+ "4": [{"task": "pytorch-model-recovery", "attempt": 3, "arms": ["cp"]}, {"task": "torch-tensor-parallelism", "attempt": 3, "arms": ["cp"]}]}

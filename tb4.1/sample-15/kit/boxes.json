@@ -1,0 +1,62 @@
+{
+ "01": {
+  "sandbox_id": "d865a4b3-7d62-4819-bc4c-ae1fa1a131c9",
+  "task": "html-js-filter"
+ },
+ "02": {
+  "sandbox_id": "b7d3a81a-8e1b-43a4-8420-8f74a2a1961e",
+  "task": "sound-change-cascade"
+ },
+ "03": {
+  "sandbox_id": "742a2769-fe1a-45d7-9202-61010c45e352",
+  "task": "telecom-entity-resolution"
+ },
+ "04": {
+  "sandbox_id": "143a415b-80f4-453f-9f24-a8db356e5b65",
+  "task": "retro-console-soc"
+ },
+ "05": {
+  "sandbox_id": "74884803-8fbb-4cd1-8d20-cf70526e0de7",
+  "task": "wal-recovery-ordering"
+ },
+ "06": {
+  "sandbox_id": "45ba097f-9867-468c-9ad4-16ceba38301e",
+  "task": "vba-userform-port"
+ },
+ "07": {
+  "sandbox_id": "90529882-8387-45ad-8df7-24005709359c",
+  "task": "batched-eval-parity"
+ },
+ "08": {
+  "sandbox_id": "128619c0-9716-439e-a5de-9da8f102a3b8",
+  "task": "layout-config-recreation2"
+ },
+ "09": {
+  "sandbox_id": "5ef4821d-ec4c-470a-961b-b3d917a8d4b6",
+  "task": "coq-block-bound"
+ },
+ "10": {
+  "sandbox_id": "3623ff02-4773-4913-b29d-e49ce18ca20b",
+  "task": "ks-solver-cpp"
+ },
+ "11": {
+  "sandbox_id": "1843bb9d-b86e-40f1-9328-c5ac2c4ad1f3",
+  "task": "fin-saccr-rwa"
+ },
+ "12": {
+  "sandbox_id": "f62a6d7a-3ec2-4d1b-902a-3c220e0cc8dd",
+  "task": "roy-polymorph-cn"
+ },
+ "13": {
+  "sandbox_id": "7c102096-9b5c-4443-a260-094a1a101755",
+  "task": "sglang-qwen-burst"
+ },
+ "14": {
+  "sandbox_id": "19aa8f8c-61f3-4098-89d0-d2b337c95c68",
+  "task": "intrastat-meldung"
+ },
+ "15": {
+  "sandbox_id": "5ddd73ff-796b-431e-9970-1e91bb4e02e1",
+  "task": "freecad-spring-clip"
+ }
+}

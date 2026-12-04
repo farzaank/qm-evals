@@ -1,0 +1,9 @@
+[02:01:35] box 22: 2 units, 3 trials to run, 0 already done
+[02:14:08] oracle__a1__retro-console-soc: pass in 12.5m
+[03:48:01] thinned capture opus-qm-cp2__a2__retro-console-soc: 210 MB -> 7 MB
+[04:24:06] thinned capture opus-qm-cp2__a1__retro-console-soc: 202 MB -> 8 MB
+[04:28:07] thinned capture opus-qm-cp2__a2__retro-console-soc: 206 MB -> 9 MB
+[05:08:07] thinned capture opus-qm-cp2__a2__retro-console-soc: 205 MB -> 10 MB
+[05:16:29] opus-qm-cp2__a1__retro-console-soc: pass in 182.3m
+[05:30:23] opus-qm-cp2__a2__retro-console-soc: pass in 195.9m
+[05:30:23] ALL DONE

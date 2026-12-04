@@ -1,0 +1,7 @@
+{"box": "4", "job": "opus-qm-cp__a1__feal-differential-cryptanalysis", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "4", "job": "opus-qm-base__a2__winning-avg-corewars", "outcome": "timeout", "verifier_enospc": false, "agent_enospc": 0, "verifier": "2 failed, 1 passed"}
+{"box": "4", "job": "opus-qm-base__a2__feal-differential-cryptanalysis", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "4", "job": "opus-qm-cp__a2__feal-differential-cryptanalysis", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "4", "job": "opus-qm-cp__a3__feal-differential-cryptanalysis", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "4", "job": "opus-qm-base__a3__feal-differential-cryptanalysis", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "4", "job": "opus-qm-cp__a2__winning-avg-corewars", "outcome": "timeout", "verifier_enospc": false, "agent_enospc": 0, "verifier": "2 failed, 1 passed"}

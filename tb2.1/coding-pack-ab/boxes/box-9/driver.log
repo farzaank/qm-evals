@@ -1,0 +1,27 @@
+[02:37:04] box 9: 10 units, 20 trials to run, 0 already done
+[03:08:55] opus-qm-base__a3__caffe-cifar-10: pass in 31.8m
+[03:12:21] opus-qm-cp__a3__caffe-cifar-10: pass in 35.3m
+[03:27:32] opus-qm-cp__a1__compile-compcert: pass in 18.6m
+[03:30:58] opus-qm-base__a1__query-optimize: pass in 18.5m
+[03:35:49] opus-qm-base__a1__compile-compcert: pass in 23.4m
+[03:42:45] opus-qm-cp__a1__query-optimize: pass in 33.7m
+[03:51:31] opus-qm-base__a2__query-optimize: pass in 24.0m
+[03:55:13] opus-qm-cp__a3__query-optimize: pass in 24.2m
+[03:55:52] opus-qm-base__a2__compile-compcert: pass in 20.0m
+[03:56:46] opus-qm-cp__a2__query-optimize: pass in 29.1m
+[04:01:41] opus-qm-base__a3__query-optimize: pass in 18.9m
+[04:05:38] box 9: 5 units, 9 trials to run, 11 already done
+[04:08:09] opus-qm-cp__a1__nginx-request-logging: pass in 2.2m
+[04:08:17] opus-qm-base__a1__nginx-request-logging: pass in 2.2m
+[04:08:22] opus-qm-cp__a3__modernize-scientific-stack: pass in 2.6m
+[04:08:23] opus-qm-base__a2__nginx-request-logging: pass in 2.2m
+[04:08:25] opus-qm-cp__a2__modernize-scientific-stack: pass in 2.8m
+[04:08:25] opus-qm-base__a3__modernize-scientific-stack: pass in 2.6m
+[04:10:05] opus-qm-cp__a2__nginx-request-logging: pass in 1.9m
+[04:10:20] opus-qm-cp__a3__nginx-request-logging: pass in 2.0m
+[04:10:20] opus-qm-base__a3__nginx-request-logging: pass in 1.9m
+[04:10:20] ALL DONE
+[04:18:22] box 9: 1 units, 2 trials to run, 20 already done
+[04:23:20] opus-qm-cp__a3__mteb-retrieve__r5: pass in 5.0m
+[04:24:00] opus-qm-base__a3__mteb-retrieve__r5: pass in 5.5m
+[04:24:01] ALL DONE

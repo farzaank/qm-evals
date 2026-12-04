@@ -1,0 +1,9 @@
+[19:44:05] box 01: 1 units, 4 trials to run, 0 already done
+[19:44:16] oracle__a1__html-js-filter: infra in 0.2m (Docker compose command failed for environment html-js-filter. Command: docker compose --project-name html-js-filter__vteokrm__env --project-directory /home/user)
+[19:45:08] oracle__a1__html-js-filter__r1: infra in 0.1m (Docker compose command failed for environment html-js-filter. Command: docker compose --project-name html-js-filter__8xvdpoq__env --project-directory /home/user)
+[19:46:04] box 01: 1 units, 4 trials to run, 0 already done
+[19:54:38] oracle__a1__html-js-filter: pass in 8.6m
+[20:11:18] opus-claude-code__a1__html-js-filter: fail in 11.8m
+[20:38:17] opus-qm-base__a1__html-js-filter: fail in 38.1m
+[21:02:16] opus-qm-cp__a1__html-js-filter: pass in 62.5m
+[21:02:17] ALL DONE

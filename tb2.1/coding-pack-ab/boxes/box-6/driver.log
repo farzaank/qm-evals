@@ -1,0 +1,53 @@
+[02:37:02] box 6: 21 units, 42 trials to run, 0 already done
+[02:54:06] opus-qm-cp__a3__install-windows-3.11: pass in 17.1m
+[03:01:24] opus-qm-base__a3__install-windows-3.11: pass in 24.3m
+[03:10:53] opus-qm-base__a1__schemelike-metacircular-eval: pass in 33.6m
+[03:11:40] opus-qm-cp__a1__adaptive-rejection-sampler: pass in 10.2m
+[03:12:52] opus-qm-cp__a1__schemelike-metacircular-eval: pass in 35.6m
+[03:13:51] opus-qm-base__a1__adaptive-rejection-sampler: pass in 12.3m
+[03:15:53] opus-qm-base__a2__schemelike-metacircular-eval: pass in 21.8m
+[03:21:44] opus-qm-cp__a3__adaptive-rejection-sampler: pass in 8.8m
+[03:24:22] opus-qm-base__a3__adaptive-rejection-sampler: pass in 10.5m
+[03:25:28] opus-qm-base__a2__adaptive-rejection-sampler: pass in 14.6m
+[03:26:05] opus-qm-base__a1__model-extraction-relu-logits: pass in 4.3m
+[03:27:35] opus-qm-base__a2__model-extraction-relu-logits: pass in 3.2m
+[03:27:56] opus-qm-cp__a2__adaptive-rejection-sampler: pass in 16.2m
+[03:27:57] opus-qm-cp__a2__model-extraction-relu-logits: pass in 2.5m
+[03:29:30] opus-qm-cp__a3__model-extraction-relu-logits: pass in 3.4m
+[03:31:11] opus-qm-cp__a1__financial-document-processor: pass in 3.2m
+[03:32:16] opus-qm-base__a3__model-extraction-relu-logits: pass in 4.7m
+[03:32:25] opus-qm-cp__a2__schemelike-metacircular-eval: pass in 38.2m
+[03:33:03] opus-qm-cp__a1__chess-best-move: pass in 3.5m
+[03:34:33] opus-qm-base__a1__financial-document-processor: pass in 3.4m
+[03:35:07] opus-qm-base__a1__chess-best-move: pass in 2.8m
+[03:35:20] opus-qm-base__a2__chess-best-move: pass in 2.9m
+[03:37:57] opus-qm-cp__a2__chess-best-move: pass in 4.9m
+[03:38:14] opus-qm-cp__a3__chess-best-move: pass in 3.1m
+[03:38:43] opus-qm-base__a2__financial-document-processor: pass in 4.1m
+[03:38:46] opus-qm-base__a3__chess-best-move: pass in 3.4m
+[03:39:06] opus-qm-cp__a1__feal-linear-cryptanalysis: safety_stop in 1.1m (HE-QM-003 the QM turn did not finish: http 200, status failed, Cyber safeguards flagged this message. If this )
+[03:39:12] opus-qm-base__a1__feal-linear-cryptanalysis: safety_stop in 0.9m (HE-QM-003 the QM turn did not finish: http 200, status failed, Cyber safeguards flagged this message. If this )
+[03:39:59] opus-qm-base__a2__feal-linear-cryptanalysis: safety_stop in 1.1m (HE-QM-003 the QM turn did not finish: http 200, status failed, Cyber safeguards flagged this message. If this )
+[03:40:13] opus-qm-cp__a2__feal-linear-cryptanalysis: safety_stop in 1.1m (HE-QM-003 the QM turn did not finish: http 200, status failed, Cyber safeguards flagged this message. If this )
+[03:40:29] opus-qm-cp__a3__feal-linear-cryptanalysis: safety_stop in 1.2m (HE-QM-003 the QM turn did not finish: http 200, status failed, Cyber safeguards flagged this message. If this )
+[03:41:00] opus-qm-base__a3__feal-linear-cryptanalysis: safety_stop in 1.0m (HE-QM-003 the QM turn did not finish: http 200, status failed, Cyber safeguards flagged this message. If this )
+[03:42:21] opus-qm-cp__a2__financial-document-processor: pass in 3.6m
+[03:42:39] opus-qm-cp__a3__financial-document-processor: pass in 2.2m
+[03:43:33] opus-qm-cp__a1__protein-assembly: safety_stop in 0.9m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:44:17] opus-qm-base__a1__protein-assembly: safety_stop in 0.7m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:44:52] opus-qm-base__a3__financial-document-processor: pass in 2.5m
+[03:45:12] opus-qm-base__a2__protein-assembly: safety_stop in 0.9m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:45:35] opus-qm-cp__a2__protein-assembly: safety_stop in 0.7m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:45:55] opus-qm-cp__a3__protein-assembly: safety_stop in 0.7m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:46:19] opus-qm-base__a3__protein-assembly: safety_stop in 0.7m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:46:37] opus-qm-cp__a1__model-extraction-relu-logits: timeout in 30.7m (Agent execution timed out after 900.0 seconds)
+[03:46:38] ALL DONE
+[03:51:03] box 6: 8 units, 16 trials to run, 42 already done
+[03:54:41] opus-qm-base__a1__mteb-retrieve: fail in 3.3m
+[03:55:06] opus-qm-cp__a1__mteb-retrieve: pass in 3.8m
+[03:57:32] opus-qm-base__a2__mteb-retrieve: fail in 2.5m
+[03:57:33] opus-qm-cp__a2__mteb-retrieve: fail in 2.4m
+[03:59:47] opus-qm-base__a3__mteb-retrieve: fail in 2.1m
+[03:59:47] opus-qm-cp__a3__mteb-retrieve: fail in 2.2m
+[04:03:22] opus-qm-base__a2__sam-cell-seg: pass in 12.3m
+[04:07:27] opus-qm-cp__a2__sam-cell-seg: pass in 16.3m

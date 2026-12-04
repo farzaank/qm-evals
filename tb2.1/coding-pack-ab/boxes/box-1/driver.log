@@ -1,0 +1,28 @@
+[02:36:55] box 1: 11 units, 22 trials to run, 0 already done
+[02:58:15] opus-qm-cp__a1__regex-chess: pass in 21.3m
+[03:03:35] opus-qm-cp__a1__gcode-to-text: pass in 5.3m
+[03:08:46] opus-qm-cp__a1__train-fasttext: pass in 31.7m
+[03:09:09] opus-qm-base__a1__gcode-to-text: fail in 5.6m
+[03:09:36] opus-qm-cp__a1__dna-assembly: safety_stop in 0.8m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:09:36] opus-qm-base__a1__dna-assembly: safety_stop in 0.7m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:12:22] opus-qm-base__a1__regex-chess: pass in 35.3m
+[03:12:43] opus-qm-cp__a3__gcode-to-text: pass in 3.0m
+[03:13:24] opus-qm-base__a2__dna-assembly: safety_stop in 0.7m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:13:43] opus-qm-cp__a2__gcode-to-text: fail in 4.1m
+[03:14:06] opus-qm-cp__a2__dna-assembly: safety_stop in 0.7m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:14:24] opus-qm-cp__a3__dna-assembly: safety_stop in 0.7m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:14:35] opus-qm-base__a2__gcode-to-text: pass in 5.4m
+[03:14:48] opus-qm-base__a3__dna-assembly: safety_stop in 0.7m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:15:45] opus-qm-base__a3__gcode-to-text: fail in 3.4m
+[03:24:45] opus-qm-base__a1__train-fasttext: pass in 47.5m
+[03:26:51] opus-qm-cp__a1__mcmc-sampling-stan: pass in 12.0m
+[03:33:36] opus-qm-base__a1__mcmc-sampling-stan: pass in 8.8m
+[03:34:29] opus-qm-base__a2__mcmc-sampling-stan: pass in 7.6m
+[03:42:19] opus-qm-cp__a2__mcmc-sampling-stan: pass in 8.7m
+[03:43:48] opus-qm-cp__a3__mcmc-sampling-stan: pass in 9.3m
+[03:51:07] opus-qm-base__a3__mcmc-sampling-stan: pass in 8.8m
+[03:51:09] ALL DONE
+[03:53:31] box 1: 2 units, 3 trials to run, 22 already done
+[03:56:10] opus-qm-cp__a3__compile-compcert: infra in 2.6m (HE-QM-002 QM core did not answer /healthz within 120 s (qm-core.log))
+[04:16:10] opus-qm-cp__a2__compile-compcert: pass in 20.0m
+[04:19:07] opus-qm-base__a3__compile-compcert: pass in 25.5m

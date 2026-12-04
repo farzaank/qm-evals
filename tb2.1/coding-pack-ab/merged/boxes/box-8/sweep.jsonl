@@ -1,0 +1,6 @@
+{"box": "8", "job": "opus-qm-cp__a1__dna-insert", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "8", "job": "opus-qm-base__a1__dna-insert", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "8", "job": "opus-qm-base__a2__dna-insert", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "8", "job": "opus-qm-cp__a2__dna-insert", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "8", "job": "opus-qm-cp__a3__dna-insert", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}
+{"box": "8", "job": "opus-qm-base__a3__dna-insert", "outcome": "safety_stop", "verifier_enospc": false, "agent_enospc": 0, "verifier": ""}

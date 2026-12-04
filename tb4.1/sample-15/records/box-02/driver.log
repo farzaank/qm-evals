@@ -1,0 +1,10 @@
+[19:47:45] box 02: 1 units, 4 trials to run, 0 already done
+[19:48:12] box 02: 1 units, 4 trials to run, 0 already done
+[19:49:43] oracle__a1__sound-change-cascade: pass in 1.5m
+[20:07:51] opus-qm-cp__a1__sound-change-cascade: pass in 11.0m
+[20:13:58] opus-qm-base__a1__sound-change-cascade: pass in 16.7m
+[20:18:29] opus-claude-code__a1__sound-change-cascade: pass in 20.9m
+[20:18:30] ALL DONE
+[20:40:20] box 02: 1 units, 1 trials to run, 4 already done
+[21:09:11] opus-qm-base__a1__coq-block-bound: pass in 28.8m
+[21:09:13] ALL DONE

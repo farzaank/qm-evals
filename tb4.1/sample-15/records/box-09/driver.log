@@ -1,0 +1,11 @@
+[19:43:46] box 09: 1 units, 4 trials to run, 0 already done
+[19:43:58] oracle__a1__coq-block-bound: infra in 0.2m (Docker compose command failed for environment coq-block-bound. Command: docker compose --project-name coq-block-bound__5c5vvjd__env --project-directory /home/us)
+[19:44:50] oracle__a1__coq-block-bound__r1: infra in 0.1m (Docker compose command failed for environment coq-block-bound. Command: docker compose --project-name coq-block-bound__emhtxcy__env --project-directory /home/us)
+[19:45:42] oracle__a1__coq-block-bound__r2: error in 0.1m (Docker compose command failed for environment coq-block-bound. Command: docker compose --project-name coq-block-bound__9bkorxj__env --project-directory /home/us)
+[19:45:56] coq-block-bound: reference solution did not pass on this box, arms not started
+[19:45:58] ALL DONE
+[19:47:04] box 09: 1 units, 4 trials to run, 0 already done
+[20:25:34] oracle__a1__coq-block-bound: pass in 38.5m
+[20:38:51] opus-qm-cp__a1__coq-block-bound: infra in 5.0m ()
+[20:39:03] opus-qm-base__a1__coq-block-bound: infra in 6.0m ()
+[21:01:17] opus-claude-code__a1__coq-block-bound: pass in 27.9m

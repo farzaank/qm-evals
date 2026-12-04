@@ -1,0 +1,25 @@
+[18:37:58] box 31: 2 units, 3 trials to run, 0 already done
+[18:41:25] oracle__a1__intrastat-meldung: pass in 3.5m
+[18:41:27] opus-qm-cp3__a1__intrastat-meldung: infra in 0.0m (no result.json: Invalid kwargs for agent 'frontier-qm':
+  Unknown option 'turn_wall_clock_ms'.
+See harbor agent schema full_agents:FrontierQmPack3 for available)
+[18:41:47] opus-qm-cp3__a2__intrastat-meldung: infra in 0.0m (no result.json: Invalid kwargs for agent 'frontier-qm':
+  Unknown option 'turn_wall_clock_ms'.
+See harbor agent schema full_agents:FrontierQmPack3 for available)
+[18:42:15] opus-qm-cp3__a1__intrastat-meldung__r1: infra in 0.0m (no result.json: Invalid kwargs for agent 'frontier-qm':
+  Unknown option 'turn_wall_clock_ms'.
+See harbor agent schema full_agents:FrontierQmPack3 for available)
+[18:42:35] opus-qm-cp3__a2__intrastat-meldung__r1: infra in 0.0m (no result.json: Invalid kwargs for agent 'frontier-qm':
+  Unknown option 'turn_wall_clock_ms'.
+See harbor agent schema full_agents:FrontierQmPack3 for available)
+[18:43:03] opus-qm-cp3__a1__intrastat-meldung__r2: error in 0.0m (no result.json: Invalid kwargs for agent 'frontier-qm':
+  Unknown option 'turn_wall_clock_ms'.
+See harbor agent schema full_agents:FrontierQmPack3 for available)
+[18:43:23] opus-qm-cp3__a2__intrastat-meldung__r2: error in 0.0m (no result.json: Invalid kwargs for agent 'frontier-qm':
+  Unknown option 'turn_wall_clock_ms'.
+See harbor agent schema full_agents:FrontierQmPack3 for available)
+[18:43:24] ALL DONE
+[19:06:40] box 31: 2 units, 2 trials to run, 1 already done
+[19:15:33] opus-qm-cp3__a1__intrastat-meldung: pass in 8.9m
+[19:17:06] opus-qm-cp3__a2__intrastat-meldung: pass in 10.1m
+[19:17:07] ALL DONE

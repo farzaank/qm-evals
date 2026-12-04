@@ -1,0 +1,18 @@
+[19:44:13] box 05: 1 units, 4 trials to run, 0 already done
+[19:44:23] oracle__a1__wal-recovery-ordering: infra in 0.2m (Docker compose command failed for environment wal-recovery-ordering. Command: docker compose --project-name wal-recovery-ordering__qyn8b45__env --project-direct)
+[19:45:13] oracle__a1__wal-recovery-ordering__r1: infra in 0.1m (Docker compose command failed for environment wal-recovery-ordering. Command: docker compose --project-name wal-recovery-ordering__apbm34q__env --project-direct)
+[19:46:04] oracle__a1__wal-recovery-ordering__r2: error in 0.1m (Docker compose command failed for environment wal-recovery-ordering. Command: docker compose --project-name wal-recovery-ordering__nar9srv__env --project-direct)
+[19:46:19] wal-recovery-ordering: reference solution did not pass on this box, arms not started
+[19:46:21] ALL DONE
+[19:47:02] box 05: 1 units, 4 trials to run, 0 already done
+[19:48:24] oracle__a1__wal-recovery-ordering: infra in 1.4m (No reward file found at /home/user/workspace/t41/run/jobs/oracle__a1__wal-recovery-ordering/wal-recovery-ordering__a2aCmQP/verifier/reward.txt or /home/user/wor)
+[19:49:46] oracle__a1__wal-recovery-ordering__r1: infra in 0.6m (No reward file found at /home/user/workspace/t41/run/jobs/oracle__a1__wal-recovery-ordering__r1/wal-recovery-ordering__NF8PChc/verifier/reward.txt or /home/user)
+[19:51:06] oracle__a1__wal-recovery-ordering__r2: error in 0.6m (No reward file found at /home/user/workspace/t41/run/jobs/oracle__a1__wal-recovery-ordering__r2/wal-recovery-ordering__W2Aapi2/verifier/reward.txt or /home/user)
+[19:51:06] wal-recovery-ordering: reference solution did not pass on this box, arms not started
+[19:51:08] ALL DONE
+[19:55:26] box 05: 1 units, 4 trials to run, 0 already done
+[20:03:18] oracle__a1__wal-recovery-ordering: pass in 7.9m
+[20:10:16] opus-qm-cp__a1__wal-recovery-ordering: fail in 5.8m
+[20:11:20] opus-qm-base__a1__wal-recovery-ordering: fail in 6.5m
+[20:12:06] opus-claude-code__a1__wal-recovery-ordering: fail in 7.0m
+[20:12:07] ALL DONE

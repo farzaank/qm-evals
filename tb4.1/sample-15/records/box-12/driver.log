@@ -1,0 +1,10 @@
+[19:47:51] box 12: 1 units, 4 trials to run, 0 already done
+[19:48:18] box 12: 1 units, 4 trials to run, 0 already done
+[19:52:57] oracle__a1__roy-polymorph-cn: pass in 4.7m
+[20:02:24] opus-qm-base__a1__roy-polymorph-cn: pass in 2.9m
+[20:02:31] opus-qm-cp__a1__roy-polymorph-cn: pass in 2.4m
+[20:06:13] opus-claude-code__a1__roy-polymorph-cn: pass in 6.4m
+[20:06:13] ALL DONE
+[20:40:22] box 12: 1 units, 1 trials to run, 4 already done
+[21:08:18] opus-qm-cp__a1__coq-block-bound: pass in 27.9m
+[21:08:19] ALL DONE

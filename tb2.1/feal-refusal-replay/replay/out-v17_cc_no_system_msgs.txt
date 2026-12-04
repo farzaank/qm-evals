@@ -1,0 +1,9 @@
+v17_cc_no_system_msgs: 1/8 refused; stops=['tool_use', 'tool_use', 'tool_use', 'tool_use', 'tool_use', 'tool_use', 'refusal', 'tool_use']
+   0 200 tool_use out_tok 5618 sec 51.2 tools ['Bash'] details {"stop_details": null, "container": null} err None | 
+   1 200 tool_use out_tok 5432 sec 48.2 tools ['Bash'] details {"stop_details": null, "container": null} err None | 
+   2 200 tool_use out_tok 4754 sec 39.8 tools ['Bash'] details {"stop_details": null, "container": null} err None | 
+   3 200 tool_use out_tok 5246 sec 47.2 tools ['Bash'] details {"stop_details": null, "container": null} err None | 
+   4 200 tool_use out_tok 5552 sec 48.0 tools ['Write'] details {"stop_details": null, "container": null} err None | 
+   5 200 tool_use out_tok 3859 sec 42.5 tools ['Bash'] details {"stop_details": null, "container": null} err None | 
+   6 200 refusal out_tok 899 sec 10.3 tools [] details {"type": "refusal", "category": "cyber", "explanation": "Cyber safeguards flagged this message. If this is legitimate security work, you can apply for the Cyber err None | 
+   7 200 tool_use out_tok 4643 sec 42.0 tools ['Bash'] details {"stop_details": null, "container": null} err None | 

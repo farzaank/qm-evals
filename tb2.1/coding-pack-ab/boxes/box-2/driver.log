@@ -1,0 +1,64 @@
+[02:36:56] box 2: 23 units, 46 trials to run, 0 already done
+[02:58:39] opus-qm-cp__a2__train-fasttext: pass in 21.4m
+[03:01:56] opus-qm-base__a2__regex-chess: pass in 25.0m
+[03:07:02] opus-qm-base__a1__cobol-modernization: pass in 8.3m
+[03:07:03] opus-qm-cp__a1__cobol-modernization: pass in 8.4m
+[03:07:58] opus-qm-base__a2__train-fasttext: pass in 30.8m
+[03:10:08] opus-qm-base__a2__cobol-modernization: pass in 8.2m
+[03:14:10] opus-qm-cp__a3__cobol-modernization: pass in 7.0m
+[03:14:22] opus-qm-base__a3__cobol-modernization: pass in 6.4m
+[03:15:19] opus-qm-cp__a1__mailman: pass in 7.2m
+[03:16:10] opus-qm-cp__a2__cobol-modernization: pass in 9.1m
+[03:16:12] opus-qm-base__a1__mailman: pass in 6.1m
+[03:19:57] opus-qm-cp__a1__llm-inference-batching-scheduler: pass in 3.7m
+[03:20:46] opus-qm-base__a2__mailman: pass in 6.6m
+[03:21:05] opus-qm-cp__a2__mailman: pass in 6.7m
+[03:21:58] opus-qm-base__a3__mailman: pass in 5.8m
+[03:22:08] opus-qm-cp__a3__mailman: pass in 6.8m
+[03:22:46] opus-qm-base__a1__llm-inference-batching-scheduler: pass in 2.8m
+[03:23:29] opus-qm-cp__a2__llm-inference-batching-scheduler: pass in 2.4m
+[03:23:58] opus-qm-cp__a3__llm-inference-batching-scheduler: pass in 2.0m
+[03:24:21] opus-qm-base__a2__llm-inference-batching-scheduler: pass in 3.6m
+[03:25:12] opus-qm-base__a3__llm-inference-batching-scheduler: pass in 3.1m
+[03:26:37] opus-qm-cp__a1__path-tracing-reverse: pass in 3.8m
+[03:26:39] opus-qm-cp__a2__regex-chess: pass in 49.6m
+[03:26:49] opus-qm-base__a1__path-tracing-reverse: pass in 3.3m
+[03:27:38] opus-qm-base__a2__path-tracing-reverse: pass in 3.6m
+[03:27:57] opus-qm-cp__a2__path-tracing-reverse: pass in 3.6m
+[03:28:41] opus-qm-cp__a3__path-tracing-reverse: pass in 3.5m
+[03:29:34] opus-qm-cp__a1__path-tracing: pass in 2.8m
+[03:29:45] opus-qm-base__a1__path-tracing: pass in 2.9m
+[03:30:22] opus-qm-base__a2__path-tracing: pass in 2.7m
+[03:30:28] opus-qm-cp__a2__path-tracing: pass in 2.5m
+[03:30:44] opus-qm-base__a3__path-tracing-reverse: pass in 4.1m
+[03:31:10] opus-qm-cp__a1__sqlite-db-truncate: pass in 1.4m
+[03:31:40] opus-qm-cp__a3__path-tracing: pass in 3.0m
+[03:31:50] opus-qm-base__a1__sqlite-db-truncate: pass in 1.4m
+[03:32:00] opus-qm-base__a2__sqlite-db-truncate: pass in 1.5m
+[03:32:12] opus-qm-cp__a2__sqlite-db-truncate: pass in 1.4m
+[03:32:30] opus-qm-cp__a3__sqlite-db-truncate: pass in 1.3m
+[03:32:45] opus-qm-base__a3__path-tracing: pass in 3.2m
+[03:33:06] opus-qm-base__a3__sqlite-db-truncate: pass in 1.4m
+[03:35:27] opus-qm-base__a1__overfull-hbox: pass in 2.9m
+[03:36:11] opus-qm-cp__a1__overfull-hbox: pass in 4.2m
+[03:41:08] opus-qm-base__a2__overfull-hbox: pass in 5.7m
+[03:45:35] opus-qm-cp__a2__overfull-hbox: pass in 9.4m
+[03:48:47] opus-qm-base__a3__overfull-hbox: pass in 3.2m
+[03:55:26] opus-qm-cp__a3__overfull-hbox: timeout in 14.3m (Agent execution timed out after 750.0 seconds)
+[03:55:27] ALL DONE
+[03:55:31] box 2: 4 units, 7 trials to run, 46 already done
+[03:58:21] opus-qm-cp__a1__configure-git-webserver: pass in 2.7m
+[03:58:26] opus-qm-base__a2__configure-git-webserver: pass in 2.6m
+[03:58:33] opus-qm-base__a1__configure-git-webserver: pass in 2.8m
+[03:58:35] opus-qm-cp__a2__configure-git-webserver: pass in 2.7m
+[04:00:41] opus-qm-base__a3__configure-git-webserver: fail in 2.2m
+[04:00:45] opus-qm-cp__a3__configure-git-webserver: pass in 2.4m
+[04:10:41] opus-qm-base__a1__sam-cell-seg: pass in 15.2m
+[04:10:42] ALL DONE
+[04:18:22] box 2: 2 units, 2 trials to run, 53 already done
+[04:23:15] opus-qm-base__a1__mteb-retrieve__r5: pass in 4.9m
+[04:23:16] opus-qm-base__a1__pytorch-model-cli__r5: pass in 4.8m
+[04:23:17] ALL DONE
+[04:24:54] box 2: 1 units, 1 trials to run, 55 already done
+[04:25:15] opus-qm-cp__a3__torch-pipeline-parallelism__r5: infra in 0.3m (HE-QM-001 image harness-eval/qm-src:5efec128451c is missing on this machine: vm-run.sh builds the QM images be)
+[04:26:18] opus-qm-cp__a3__torch-pipeline-parallelism__r6: infra in 0.3m (HE-QM-001 image harness-eval/qm-src:5efec128451c is missing on this machine: vm-run.sh builds the QM images be)

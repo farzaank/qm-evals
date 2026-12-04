@@ -1,0 +1,42 @@
+{
+ "31": {
+  "maxtrials": 2,
+  "oracle": true,
+  "units": [
+   {
+    "task": "intrastat-meldung",
+    "arms": [
+     "new3"
+    ],
+    "attempt": 1
+   },
+   {
+    "task": "intrastat-meldung",
+    "arms": [
+     "new3"
+    ],
+    "attempt": 2
+   }
+  ]
+ },
+ "32": {
+  "maxtrials": 2,
+  "oracle": true,
+  "units": [
+   {
+    "task": "retro-console-soc",
+    "arms": [
+     "new3"
+    ],
+    "attempt": 1
+   },
+   {
+    "task": "retro-console-soc",
+    "arms": [
+     "new3"
+    ],
+    "attempt": 2
+   }
+  ]
+ }
+}

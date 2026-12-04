@@ -1,0 +1,13 @@
+[19:44:41] box 14: 1 units, 4 trials to run, 0 already done
+[19:44:53] oracle__a1__intrastat-meldung: infra in 0.2m (Docker compose command failed for environment intrastat-meldung. Command: docker compose --project-name intrastat-meldung__yrjvoht__env --project-directory /hom)
+[19:45:45] oracle__a1__intrastat-meldung__r1: infra in 0.1m (Docker compose command failed for environment intrastat-meldung. Command: docker compose --project-name intrastat-meldung__warvwzk__env --project-directory /hom)
+[19:46:36] oracle__a1__intrastat-meldung__r2: error in 0.1m (Docker compose command failed for environment intrastat-meldung. Command: docker compose --project-name intrastat-meldung__auf9lli__env --project-directory /hom)
+[19:47:02] box 14: 1 units, 4 trials to run, 0 already done
+[19:49:56] oracle__a1__intrastat-meldung: pass in 2.9m
+[20:05:00] opus-qm-base__a1__intrastat-meldung: fail in 7.8m
+[20:05:41] opus-qm-cp__a1__intrastat-meldung: pass in 8.8m
+[20:06:54] opus-claude-code__a1__intrastat-meldung: pass in 9.3m
+[20:06:54] ALL DONE
+[20:41:15] box 14: 1 units, 1 trials to run, 4 already done
+[21:12:47] opus-qm-base__a1__sglang-qwen-burst: fail in 31.5m
+[21:12:48] ALL DONE

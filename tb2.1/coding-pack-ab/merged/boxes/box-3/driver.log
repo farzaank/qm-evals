@@ -1,0 +1,33 @@
+[02:37:03] box 3: 14 units, 28 trials to run, 0 already done
+[02:58:25] opus-qm-cp__a3__regex-chess: pass in 21.4m
+[03:01:27] opus-qm-base__a3__regex-chess: pass in 24.3m
+[03:02:55] opus-qm-cp__a1__pytorch-model-cli: pass in 4.5m
+[03:06:17] opus-qm-cp__a1__large-scale-text-editing: pass in 3.3m
+[03:07:16] opus-qm-base__a1__pytorch-model-cli: fail in 4.4m
+[03:13:57] opus-qm-base__a3__train-fasttext: pass in 36.6m
+[03:16:46] opus-qm-base__a1__large-scale-text-editing: pass in 2.9m
+[03:22:24] opus-qm-base__a2__pytorch-model-cli: pass in 5.6m
+[03:24:02] opus-qm-cp__a1__torch-pipeline-parallelism: fail in 10.0m
+[03:27:47] opus-qm-cp__a2__pytorch-model-cli: pass in 5.3m
+[03:31:47] opus-qm-base__a1__torch-pipeline-parallelism: fail in 7.8m
+[03:32:38] opus-qm-cp__a3__train-fasttext: pass in 55.4m
+[03:34:02] opus-qm-cp__a3__pytorch-model-cli: pass in 6.2m
+[03:35:36] opus-qm-base__a2__large-scale-text-editing: pass in 2.9m
+[03:38:09] opus-qm-base__a3__pytorch-model-cli: pass in 5.5m
+[03:38:27] opus-qm-cp__a3__large-scale-text-editing: pass in 2.8m
+[03:38:41] opus-qm-cp__a2__large-scale-text-editing: pass in 4.7m
+[03:40:41] opus-qm-cp__a1__sanitize-git-repo: pass in 2.2m
+[03:41:19] opus-qm-base__a2__torch-pipeline-parallelism: pass in 9.5m
+[03:41:22] opus-qm-base__a1__sanitize-git-repo: pass in 2.7m
+[03:42:00] opus-qm-base__a3__large-scale-text-editing: pass in 3.8m
+[03:43:40] opus-qm-cp__a2__sanitize-git-repo: pass in 2.2m
+[03:43:46] opus-qm-base__a2__sanitize-git-repo: pass in 3.1m
+[03:44:34] opus-qm-cp__a3__sanitize-git-repo: fail in 2.6m
+[03:45:27] opus-qm-base__a3__sanitize-git-repo: pass in 1.8m
+[03:57:34] opus-qm-cp__a2__torch-pipeline-parallelism: pass in 16.2m
+[03:57:43] opus-qm-cp__a3__torch-pipeline-parallelism: fail in 12.2m
+[04:07:53] opus-qm-base__a3__torch-pipeline-parallelism: pass in 10.3m
+[04:07:53] ALL DONE
+[04:18:22] box 3: 2 units, 3 trials to run, 24 already done
+[04:29:25] opus-qm-base__a1__torch-pipeline-parallelism__r5: pass in 11.0m
+[04:37:06] opus-qm-cp__a1__torch-pipeline-parallelism__r5: pass in 18.7m

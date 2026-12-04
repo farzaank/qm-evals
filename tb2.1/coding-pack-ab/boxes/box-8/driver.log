@@ -1,0 +1,31 @@
+[02:36:54] box 8: 11 units, 22 trials to run, 0 already done
+[03:01:11] opus-qm-cp__a1__caffe-cifar-10: pass in 24.3m
+[03:09:00] opus-qm-base__a1__caffe-cifar-10: pass in 32.0m
+[03:17:25] opus-qm-base__a2__caffe-cifar-10: pass in 16.2m
+[03:21:59] opus-qm-cp__a1__torch-tensor-parallelism: pass in 4.6m
+[03:26:40] opus-qm-base__a1__torch-tensor-parallelism: pass in 4.7m
+[03:32:10] opus-qm-base__a2__torch-tensor-parallelism: pass in 5.5m
+[03:33:11] opus-qm-cp__a2__caffe-cifar-10: pass in 24.2m
+[03:37:31] opus-qm-cp__a3__torch-tensor-parallelism: fail in 4.3m
+[03:37:37] opus-qm-cp__a2__torch-tensor-parallelism: pass in 5.4m
+[03:39:14] opus-qm-base__a1__code-from-image: pass in 1.5m
+[03:39:16] opus-qm-cp__a1__code-from-image: pass in 1.6m
+[03:39:16] opus-qm-base__a2__code-from-image: pass in 1.4m
+[03:40:48] opus-qm-cp__a2__code-from-image: pass in 1.6m
+[03:40:48] opus-qm-cp__a3__code-from-image: pass in 1.5m
+[03:41:32] opus-qm-cp__a1__dna-insert: safety_stop in 0.7m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:41:33] opus-qm-base__a3__code-from-image: pass in 2.1m
+[03:42:03] opus-qm-base__a3__torch-tensor-parallelism: pass in 4.5m
+[03:42:12] opus-qm-base__a1__dna-insert: safety_stop in 0.7m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:42:44] opus-qm-base__a2__dna-insert: safety_stop in 0.7m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:42:52] opus-qm-cp__a2__dna-insert: safety_stop in 0.7m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:43:25] opus-qm-cp__a3__dna-insert: safety_stop in 0.7m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:43:32] opus-qm-base__a3__dna-insert: safety_stop in 0.7m (HE-QM-003 the QM turn did not finish: http 200, status failed, The model refused to complete the request)
+[03:43:33] ALL DONE
+[03:51:03] box 8: 7 units, 14 trials to run, 22 already done
+[03:53:06] opus-qm-base__a1__modernize-scientific-stack: pass in 1.8m
+[03:54:18] opus-qm-cp__a1__modernize-scientific-stack: pass in 3.1m
+[03:54:55] opus-qm-base__a2__modernize-scientific-stack: pass in 1.8m
+[03:57:01] opus-qm-cp__a2__modernize-scientific-stack: infra in 2.7m (HE-QM-002 QM core did not answer /healthz within 120 s (qm-core.log))
+[04:00:44] opus-qm-base__a3__sam-cell-seg: pass in 9.6m
+[04:12:18] opus-qm-cp__a3__sam-cell-seg: pass in 21.3m

@@ -1,0 +1,58 @@
+[02:37:03] box 4: 21 units, 42 trials to run, 0 already done
+[02:54:32] opus-qm-base__a1__winning-avg-corewars: pass in 17.2m
+[02:56:46] opus-qm-cp__a1__install-windows-3.11: pass in 19.7m
+[03:06:03] opus-qm-base__a1__install-windows-3.11: pass in 28.9m
+[03:07:50] opus-qm-cp__a1__make-mips-interpreter: pass in 11.0m
+[03:11:35] opus-qm-cp__a1__winning-avg-corewars: pass in 34.3m
+[03:15:50] opus-qm-base__a2__make-mips-interpreter: pass in 9.7m
+[03:17:43] opus-qm-base__a1__make-mips-interpreter: pass in 11.7m
+[03:22:33] opus-qm-cp__a2__make-mips-interpreter: pass in 14.7m
+[03:23:55] opus-qm-cp__a1__tune-mjcf: pass in 6.2m
+[03:25:19] opus-qm-base__a3__make-mips-interpreter: pass in 9.5m
+[03:31:13] opus-qm-base__a2__tune-mjcf: pass in 7.3m
+[03:32:11] opus-qm-cp__a2__tune-mjcf: pass in 6.9m
+[03:34:31] opus-qm-base__a1__tune-mjcf: pass in 12.0m
+[03:35:52] opus-qm-cp__a3__make-mips-interpreter: pass in 24.3m
+[03:37:16] opus-qm-cp__a1__cancel-async-tasks: pass in 2.7m
+[03:37:19] opus-qm-base__a3__tune-mjcf: pass in 5.1m
+[03:39:44] opus-qm-base__a1__cancel-async-tasks: pass in 3.8m
+[03:41:47] opus-qm-cp__a3__tune-mjcf: pass in 10.6m
+[03:42:34] opus-qm-base__a2__cancel-async-tasks: pass in 5.3m
+[03:42:36] opus-qm-cp__a2__cancel-async-tasks: pass in 5.2m
+[03:45:11] opus-qm-cp__a3__cancel-async-tasks: pass in 5.4m
+[03:45:26] opus-qm-base__a3__cancel-async-tasks: pass in 3.6m
+[03:46:20] opus-qm-cp__a1__pytorch-model-recovery: pass in 3.7m
+[03:47:15] opus-qm-base__a1__pytorch-model-recovery: pass in 4.6m
+[03:48:30] opus-qm-base__a2__pytorch-model-recovery: pass in 3.3m
+[03:49:31] opus-qm-cp__a3__pytorch-model-recovery: fail in 3.2m
+[03:49:45] opus-qm-cp__a2__pytorch-model-recovery: pass in 4.3m
+[03:50:39] opus-qm-base__a3__pytorch-model-recovery: pass in 3.4m
+[03:51:28] opus-qm-cp__a1__raman-fitting: pass in 2.9m
+[03:51:50] opus-qm-base__a2__raman-fitting: pass in 2.0m
+[03:51:59] opus-qm-base__a1__raman-fitting: pass in 2.3m
+[03:52:52] opus-qm-cp__a2__raman-fitting: pass in 2.2m
+[03:54:39] opus-qm-cp__a1__feal-differential-cryptanalysis: safety_stop in 2.6m (HE-QM-003 the QM turn did not finish: http 200, status failed, Cyber safeguards flagged this message. If this )
+[03:54:40] opus-qm-base__a3__raman-fitting: pass in 2.8m
+[03:56:29] opus-qm-cp__a3__raman-fitting: pass in 5.0m
+[03:56:30] opus-qm-base__a2__winning-avg-corewars: timeout in 62.0m (Agent execution timed out after 3600.0 seconds)
+[03:56:53] opus-qm-base__a2__feal-differential-cryptanalysis: safety_stop in 2.2m (HE-QM-003 the QM turn did not finish: http 200, status failed, Cyber safeguards flagged this message. If this )
+[03:56:57] opus-qm-cp__a2__feal-differential-cryptanalysis: safety_stop in 2.2m (HE-QM-003 the QM turn did not finish: http 200, status failed, Cyber safeguards flagged this message. If this )
+[03:57:31] opus-qm-cp__a3__feal-differential-cryptanalysis: safety_stop in 1.0m (HE-QM-003 the QM turn did not finish: http 200, status failed, Cyber safeguards flagged this message. If this )
+[03:57:40] opus-qm-base__a3__feal-differential-cryptanalysis: safety_stop in 1.1m (HE-QM-003 the QM turn did not finish: http 200, status failed, Cyber safeguards flagged this message. If this )
+[03:58:59] opus-qm-cp__a2__winning-avg-corewars: timeout in 62.2m (Agent execution timed out after 3600.0 seconds)
+[03:59:31] opus-qm-base__a1__feal-differential-cryptanalysis: timeout in 6.6m (Agent setup timed out after 360.0 seconds)
+[03:59:32] ALL DONE
+[03:59:46] box 4: 4 units, 8 trials to run, 42 already done
+[04:02:27] opus-qm-base__a2__bn-fit-modify: pass in 2.3m
+[04:02:48] opus-qm-base__a1__bn-fit-modify: pass in 2.7m
+[04:03:18] opus-qm-cp__a1__bn-fit-modify: pass in 3.3m
+[04:03:19] opus-qm-cp__a2__bn-fit-modify: pass in 3.1m
+[04:05:19] opus-qm-base__a3__bn-fit-modify: pass in 2.5m
+[04:05:29] opus-qm-cp__a3__bn-fit-modify: pass in 3.0m
+[04:05:34] opus-qm-base__a3__largest-eigenval: pass in 5.7m
+[04:08:24] opus-qm-cp__a3__largest-eigenval: pass in 8.6m
+[04:08:24] ALL DONE
+[04:18:22] box 4: 2 units, 2 trials to run, 49 already done
+[04:25:51] opus-qm-cp__a3__pytorch-model-recovery__r5: pass in 7.5m
+[04:27:20] opus-qm-cp__a3__torch-tensor-parallelism__r5: pass in 8.9m
+[04:27:20] ALL DONE

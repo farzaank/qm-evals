@@ -1,0 +1,5 @@
+[02:02:46] box 23: 2 units, 3 trials to run, 0 already done
+[02:05:53] oracle__a1__intrastat-meldung: pass in 3.1m
+[02:18:39] opus-qm-cp2__a1__intrastat-meldung: pass in 12.8m
+[02:18:54] opus-qm-cp2__a2__intrastat-meldung: fail in 12.7m
+[02:18:54] ALL DONE
