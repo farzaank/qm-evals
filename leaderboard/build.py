@@ -31,6 +31,12 @@ A = [
   dict(id='qm-base', name='QM', version='main 3a305695', family='qm', source='Our run, Dec 2 2026', rows=norm_ours('base')),
   dict(id='qm-cp', name='QM coding-pack', version='5efec128', family='qm', source='Our run, Dec 2 2026', rows=norm_ours('cp')),
 ]
+# QM augmented: coding-pack trials with the PR #4238 reruns swapped in on the tasks that were rerun (projection, not a full run)
+_r21 = [json.loads(l) for l in open(f'{R}/tb2.1/pr4238-reruns/trials.jsonl')]
+_rerun_tasks = {r['task'] for r in _r21}
+_aug = [r for r in norm_ours('cp') if r['task'] not in _rerun_tasks] + [dict(task=r['task'], attempt=r['attempt'], outcome=r['outcome'], usd=r.get('usd') or 0, minutes=r.get('agent_min')) for r in _r21]
+A.append(dict(id='qm-aug', name='QM augmented', version='coding-pack + #4238 fixes', family='qm', projected=True,
+              source='Projection: coding-pack trials, with #4238 reruns (3ee79303) swapped in on the 5 TB2.1 tasks and #4238 reruns (e03c8f66; fin-saccr-rwa from 3ee79303) on the 3 TB4.1 tasks it was rerun on', rows=_aug))
 SAFETY = {'dna-assembly', 'dna-insert', 'feal-differential-cryptanalysis', 'feal-linear-cryptanalysis', 'protein-assembly'}
 tasks = sorted({r['task'] for a in A for r in a['rows']})
 for a in A:
@@ -83,6 +89,18 @@ rerun41a = dict(commit='3ee79303', tasks={
   'fin-saccr-rwa': [dict(outcome='pass', minutes=10.5, usd=1.10), dict(outcome='pass', minutes=10.1, usd=1.58)],
   'retro-console-soc': [dict(outcome='pass', minutes=177, usd=31.40), dict(outcome='pass', minutes=193, usd=52.09)],
   'intrastat-meldung': [dict(outcome='pass', minutes=11.1, usd=2.35), dict(outcome='fail', minutes=6.5, usd=2.71)]})
+aug = next(a for a in A if a['id'] == 'qm-aug')
+_k = 0; _spend = 0; _min = 0; aug_t41 = {}
+for t in t41:
+    runs = rerun41['tasks'].get(t['task']) or rerun41a['tasks'].get(t['task'])
+    if runs:
+        frac_ = sum(r['outcome'] == 'pass' for r in runs) / len(runs); u = sum(r['usd'] for r in runs) / len(runs); m = sum(r['minutes'] for r in runs) / len(runs)
+        aug_t41[t['task']] = dict(outcome='pass' if frac_ == 1 else ('fail' if frac_ == 0 else 'mixed'), minutes=m, usd=u, runs=len(runs), passes=sum(r['outcome'] == 'pass' for r in runs))
+    else:
+        c = t['qm-cp']; frac_ = 1.0 if c['outcome'] == 'pass' else 0.0; u = c['usd']; m = c['minutes']; aug_t41[t['task']] = dict(c)
+    _k += frac_; _spend += u; _min += m
+for t in t41: t['qm-aug'] = aug_t41[t['task']]
+aug['tb41'] = dict(n=15, k=round(_k, 2), rate=round(100*_k/15, 1), ci=wilson(_k, 15), spend=round(_spend, 2), minutes=round(_min))
 json.dump(dict(agents=A, tb21_tasks=tasks, safety_tasks=sorted(SAFETY), tb41=t41, rerun21=rerun21, rerun41=rerun41, rerun41a=rerun41a), open(os.path.join(HERE, 'public', 'data.json'), 'w'), indent=1)
 for a in A: print(a['id'], a['tb21'], a.get('tb41'))
 print(rerun21); print(dict(rerun41a['tasks'])); print(dict(rerun41['tasks']))
