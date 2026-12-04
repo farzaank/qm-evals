@@ -1,0 +1,1 @@
+{ "name": "qm-harness-evals", "private": true, "scripts": { "start": "node server.js", "build": "python3 build.py" } }

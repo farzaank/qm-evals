@@ -48,6 +48,7 @@ tb4.1/
   sample-15/          15-task 3-arm sample: report, registry, per-box summaries, records (transcripts, verifier output), scripts, kit
   cc-vs-qm-diffs.md   transcript diffs on the 3 tasks where arms split
   pr4238-r1/, pr4238-r2/  #4238 validation runs: report, trials, records, kit
+leaderboard/          static leaderboard (build.py -> data.json, node server.js)
 harness-patches/      patches to g-harness-evals (TB2.1 sanity rig, QM docker-shim fix)
 qm-changes/           PR description of the change these evals motivated
 ```
