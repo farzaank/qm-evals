@@ -101,6 +101,16 @@ for t in t41:
     _k += frac_; _spend += u; _min += m
 for t in t41: t['qm-aug'] = aug_t41[t['task']]
 aug['tb41'] = dict(n=15, k=round(_k, 2), rate=round(100*_k/15, 1), ci=wilson(_k, 15), spend=round(_spend, 2), minutes=round(_min))
-json.dump(dict(agents=A, tb21_tasks=tasks, safety_tasks=sorted(SAFETY), tb41=t41, rerun21=rerun21, rerun41=rerun41, rerun41a=rerun41a), open(os.path.join(HERE, 'public', 'data.json'), 'w'), indent=1)
+# ---- TB4.1 sample 2: Claude Code vs QM #4238 (measured) ----
+s2 = [json.loads(l) for l in open(f'{R}/tb4.1/sample-2/trials.jsonl')]
+s2t = {}
+for r in s2: s2t.setdefault(r['task'], {})[r['arm']] = dict(outcome=r['outcome'], minutes=r['wall_min'], usd=r['usd'], error=r['error'])
+s2rows = []
+for arm, nm, ver in (('cc', 'Claude Code', '2.1.312'), ('new4', 'QM #4238', '40412d70')):
+    cs = [t[arm] for t in s2t.values()]; k = sum(c['outcome'] == 'pass' for c in cs); n = len(cs)
+    s2rows.append(dict(id=arm, name=nm, version=ver, n=n, k=k, rate=round(100*k/n, 1), ci=wilson(k, n), spend=round(sum(c['usd'] for c in cs), 2),
+                       minutes=round(sum(c['minutes'] for c in cs)), errors=sum(c['outcome'] == 'error' for c in cs)))
+sample2 = dict(rows=s2rows, tasks=[dict(task=t, cc=v['cc'], new4=v['new4']) for t, v in sorted(s2t.items())])
+json.dump(dict(sample2=sample2, agents=A, tb21_tasks=tasks, safety_tasks=sorted(SAFETY), tb41=t41, rerun21=rerun21, rerun41=rerun41, rerun41a=rerun41a), open(os.path.join(HERE, 'public', 'data.json'), 'w'), indent=1)
 for a in A: print(a['id'], a['tb21'], a.get('tb41'))
 print(rerun21); print(dict(rerun41a['tasks'])); print(dict(rerun41['tasks']))
