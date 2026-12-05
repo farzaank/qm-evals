@@ -1,0 +1,22 @@
+{"task": "bun-sourcemap-leak", "arm": "cc", "outcome": "fail", "wall_min": 369.1, "usd": 0.55, "error": ""}
+{"task": "bun-sourcemap-leak", "arm": "new4", "outcome": "error", "wall_min": 340.2, "usd": 36.55, "error": "HE-QM-003 the QM turn did not finish: http 200, status failed, run parked after 8 claims w"}
+{"task": "ctr-optimization", "arm": "cc", "outcome": "fail", "wall_min": 1720.0, "usd": 24.33, "error": ""}
+{"task": "ctr-optimization", "arm": "new4", "outcome": "fail", "wall_min": 786.5, "usd": 34.35, "error": ""}
+{"task": "foodstuff-beta-activity", "arm": "cc", "outcome": "fail", "wall_min": 4.2, "usd": 0.31, "error": ""}
+{"task": "foodstuff-beta-activity", "arm": "new4", "outcome": "fail", "wall_min": 2.8, "usd": 0.32, "error": ""}
+{"task": "freight-dispatch-shift", "arm": "cc", "outcome": "fail", "wall_min": 839.9, "usd": 6.22, "error": ""}
+{"task": "freight-dispatch-shift", "arm": "new4", "outcome": "error", "wall_min": 340.2, "usd": 43.56, "error": "HE-QM-003 the QM turn did not finish: http 200, status failed, run parked after 8 claims w"}
+{"task": "glycan-ms2-elucidation", "arm": "cc", "outcome": "fail", "wall_min": 6.5, "usd": 0.4, "error": ""}
+{"task": "glycan-ms2-elucidation", "arm": "new4", "outcome": "fail", "wall_min": 228.0, "usd": 0.48, "error": ""}
+{"task": "heat-pump-warranty", "arm": "cc", "outcome": "fail", "wall_min": 151.7, "usd": 130.0, "error": ""}
+{"task": "heat-pump-warranty", "arm": "new4", "outcome": "error", "wall_min": 3.9, "usd": 72.41, "error": "HE-QM-003 the QM turn did not finish: http 200, status failed, Model provider API error (b"}
+{"task": "kv-live-surgery", "arm": "cc", "outcome": "fail", "wall_min": 980.0, "usd": 13.36, "error": ""}
+{"task": "kv-live-surgery", "arm": "new4", "outcome": "fail", "wall_min": 931.2, "usd": 31.77, "error": ""}
+{"task": "mvcc-lsm-compaction", "arm": "cc", "outcome": "pass", "wall_min": 8.3, "usd": 0.34, "error": ""}
+{"task": "mvcc-lsm-compaction", "arm": "new4", "outcome": "pass", "wall_min": 11.3, "usd": 0.58, "error": ""}
+{"task": "payments-pipeline-fix", "arm": "cc", "outcome": "fail", "wall_min": 1106.0, "usd": 17.4, "error": ""}
+{"task": "payments-pipeline-fix", "arm": "new4", "outcome": "error", "wall_min": 20.2, "usd": 0, "error": "Docker compose command failed for environment payments-pipeline-fix. Command: docker compo"}
+{"task": "photonic-waveguide-routing", "arm": "cc", "outcome": "fail", "wall_min": 271.1, "usd": 10.83, "error": ""}
+{"task": "photonic-waveguide-routing", "arm": "new4", "outcome": "error", "wall_min": 1240.5, "usd": 39.01, "error": "HE-QM-003 the QM turn did not finish: http 200, status failed, run parked after 8 claims w"}
+{"task": "session-window-debug", "arm": "cc", "outcome": "fail", "wall_min": 5.5, "usd": 0.56, "error": ""}
+{"task": "session-window-debug", "arm": "new4", "outcome": "fail", "wall_min": 6.5, "usd": 0.91, "error": ""}
