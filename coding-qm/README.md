@@ -1,6 +1,6 @@
 # Coding QM: hardening general agents for coding tasks
 
-Research notebook · December 2026 · [Chronology](LOG.md) · [Methods and data dictionary](METHODS.md) · [Original vs repeat](REPLICATION.md)
+Research notebook · December 2026 · [Chronology](LOG.md) · [Methods and data dictionary](METHODS.md) · [Original vs repeat](REPLICATION.md) · [Six further studies, including actual container builds](transfer/README.md)
 
 QM was asked to move `make test` from unittest to pytest on the released source of more-itertools. All 32 migrations came back green. Nine stopped running 152 of the 822 checks. The messages acknowledged a gap or qualified what had been verified. The problem was not a fabricated exit code. It was accepting a different definition of done.
 
