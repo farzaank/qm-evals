@@ -2,7 +2,9 @@
 
 Coding-harness evaluations of [QM](https://github.com/yc-software/qm) against Claude Code on Terminal-Bench 2.1 and 4.1, December 2026. Everything is here: reports, per-trial results, run kits, analysis scripts, transcripts and request captures. Use it to find where QM loses points and to check whether a change actually fixes them.
 
-All arms use the same model and settings (`claude-opus-5-5`, effort high, adaptive thinking), so differences are harness differences.
+The original Terminal-Bench arms used the same model and settings (`claude-opus-5-5`, effort high, adaptive thinking). Some reference runs differ in date, retries and infrastructure.
+
+**[Coding QM research notebook](coding-qm/README.md)** — follow-up studies of how project requirements reach a coding agent, what changes in the resulting patch and what the tests actually verify. Includes separate replication cohorts, negative results and offline score checks. These experiments use other writers as well and do not change the Terminal-Bench leaderboard.
 
 ## Headline results
 

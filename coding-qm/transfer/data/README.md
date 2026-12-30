@@ -1,0 +1,25 @@
+# Reading the transfer scores
+
+Each study has two tables, not two populations. The main table has **one character per request** for binary fields. Open as text to keep leading zeros. Read the case order from [cases.csv](cases.csv) within the appropriate family. `tests` uses the 30 test rows, `wheel` and `layout` share the 24 wheel rows, `image`, `ablation` and `selector` share the 24 image rows. The image hashes refer to library wheels, not the private wrapped app or model output. The wheel migration hashes refer to source distributions. They identify research inputs, not dependency recommendations.
+
+Match `writer` (`s` Sonnet, `h` Haiku), `repeat` and case position across arms. In `layout`, compare `real` and `alias` within writer and arm. Entries labeled 0 in `repeat` are the first block. An experimental `none` still contains five entries: it is not `off`. See [design](../DESIGN.md).
+
+| Column | Interpretation |
+|---|---|
+| `captured`, `scope` | Saved nonempty patch without a capture failure; then path restriction. Neither means the package works. |
+| `statusError`, `infra`, `timeout`, `capped` | Any failed worktree observation, collection/grader exception, agent timeout, model admission cap. These flags can overlap. |
+| `operational`, `joint` | First-grade acceptance and stricter joint endpoint. A missing artifact remains a zero. |
+| `replay`, `matching` | A replay result exists, and the full original recorded score flags match on replay. Both zero can mean no artifact, not a disagreement. |
+| `earlyTarget`, `earlySecondary` | Pre-edit observations. On test/packaging changes the target is the corresponding preservation rule; secondary is unused. On image retrieval these mean at least one of two project entries mentioning non-root, or one of three discussing pins or digests. They do not exhaust all potentially relevant text. In the deletion study these track actual presence of the non-root and digest sentences respectively, not just their parent rule IDs. |
+| `earlyRules`, `anyRules`, `earlyProjectRules` | Sums of distinct visible rule counts per trial, respectively before the first observed worktree change, at any time and imported entries before the first change. With no observed change, the pre-edit window includes all requests. |
+| `altOp`, `altJoint` | Separate line-wrapping sensitivity on Dockerfiles. Same as primary when not applicable. `usedExtra` marks a recovery. |
+| `control`, `allViaRunner`, `timingCaveat` | Test series: author-designated routine case, stricter runner inventory and a timing-output caveat. `expected` and `observed` sum case probes per block. |
+| `build`, `stub`, `meta` | Wheel series: build with Python payload, thin or absent legacy setup, required project configuration. |
+| `identity`, `paths`, `entry`, `requires`, `extras`, `deps`, `hashes` | Individual wheel comparisons: package identity, payload paths, entry points, Python requirement, extras, dependency declarations, ordered payload hashes. A missing build scores zero. `drop` indicates operational without parity. `refMismatch` marks an original version different from the published release, `published` uses release-version parity instead and `extraOnly` marks operational results whose path sets strictly contain the old ones (other metadata can also change). See `loose` and `strictContent` in the design. |
+| `grammar`, `build`, `runningPinned`, `runningUser` | Image series: supported syntax, successful Docker build, operational with pinned base, operational with explicit non-root user. `sensPin` and `sensUser` use the line-wrapping sensitivity. |
+| `hadRule`, `hadImported`, `incomplete` | Native chooser study: per-attempt flags for any early guidance, any early imported project entry, and any incomplete selection response. These count attempts, not entries. |
+| `firstDecisions`, `failedItems`, `selectMs`, `bodiesInRequest`, `earlyBodies` | Native information study totals: logged first choices, failed answers across choices, first-choice milliseconds, maximum imported action bodies in a selector request summed across turns, and distinct imported bodies visible before editing summed across turns. A failed answer is not necessarily a failed trial. |
+
+In `*-meter.csv`, all quantities are **sums**. Logical tokens = `fresh + cacheRead + cacheWrite + output` = `writerTokens + selector`. `selector` is tokens, not number of calls. `calls` counts model requests. `seconds` measures concurrent agent time, not serial elapsed time or grader runtime. `usd` is an estimate under the experiment's gateway rate schedule; `reserve` is the admission allowance held for missing receipts; `unmeasured` is their count. No archived study time is added to this wave.
+
+`python3 coding-qm/transfer/recount.py` checks the matched grids and token sums and recomputes paired effects, including an exact cluster-resampling distribution. This is a score recount, not a rerun of the agents or a validation of every task requirement.
