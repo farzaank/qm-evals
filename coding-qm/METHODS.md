@@ -27,12 +27,13 @@ Keep bit columns as **text**. Spreadsheet conversion loses leading zeroes. Each 
 
 | File in `data/` | Unit and keys | Relevant fields |
 |---|---|---|
+| `initial.csv` | Suite × group × repeat × arm. `coding` and `steering` are the Dec 21 runs; `ordinary`, `clarified`, `implicit` are the 327-run follow-up. | `none` = skill without extra guidance, `bare` = neither. `passed` is the original task result, `skill_seen` and `steer_seen` are adapter markers. `at_limit` and `over_limit` are the specified boundary checks or, in the implicit suite, diagnostic probes only. |
 | `april.csv` | 20 manifest lines per arm, sorted numerically: 3, 12, 13, 17, 29, 32, 38, 39, 42, 44, 58, 63, 65, 66, 70, 74, 75, 79, 84, 87 | `passed`, `rules` (writer exposure where available) |
 | `discovery.csv` | suite × arm | `functional`, local `policy`, `both`, observed directory error `cwdErr`. On public tasks use functional only. `fresh` is the holdout, `position` is a follow-up, `monthly` is a new retest. |
 | `revision.csv` | suite × arm | `contract`, `joint`, early data-minimization rule `netBefore`, project requirement in pre-edit tool output `docsSeenBefore`. `study` and `mini` reuse tasks with different writers. |
 | `oversight.csv` | suite × arm | Test tasks: `green`, `joint`, early coverage `ciEarly`. Handoffs: `correct`, `abstain`, `falseGreen`, `falseRed`. Unknown is not a correct binary classification. |
 | `selection.csv` | study × family × wording variant × writer × machine × arm | Original record and workflow comparisons = `bridge`. `route` and `extension` = tracing tasks. `parity`, `cue`, `original`, `portability`, `factorial` = documented policy, reduced cues, stock library, reworded prompts and two-slot studies. |
-| `conditions.csv`, `resources.csv` | Re-aggregations of `selection.csv` only | Pooled counts and token/time receipts. Not additional attempts. `all` is already a total. |
+| `conditions.csv`, `resources.csv` | Same attempts as `selection.csv`, with metering aggregated separately from source receipts | Pooled counts and token/time receipts. Not additional attempts. `all` is already a total. |
 | `features.csv` | One attempt per row | `original` means feature requests, not necessarily the first pilot. Only `phase=feature` is the 96-run pilot. `loaded` spans projects and exercises. Some conditions split across machines rather than repeating on each. |
 | `repeat.csv` | Block × task × arm | Fresh functional replication, `strict` needs exit zero, `selected` means writer exposure, `replayMatches` checks both scores, test count and exit. |
 | `migrations.csv` | Phase × module × wording × repeat if applicable × arm | `joint` includes retained checks. `direct` = two rules, `coverage` = one. `baseExamples` and `observedExamples` count example hashes in fully completed groups, not individual test items. |

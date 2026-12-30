@@ -70,6 +70,16 @@ def paired(rows, study, family, a, b, endpoint, expected):
 def verify():
     if not __debug__:
         raise RuntimeError('Assertions must be enabled; run without -O.')
+    initial = matrix('initial', 546, 'passed')
+    for arm, exposure in [('pre', 0), ('post', 42)]:
+        rows = select(initial, suite='coding', arm=arm)
+        assert sum(r['passed'].count('1') for r in rows) == 42
+        assert sum(r['skill_seen'].count('1') for r in rows) == exposure
+    for suite, expected in [('steering', dict(none=32, upfront=28, steered=30)),
+                            ('ordinary', dict(bare=36, none=39, upfront=36, steered=39))]:
+        for arm, n in expected.items():
+            rows = select(initial, suite=suite, group='main', arm=arm)
+            assert sum(r['passed'].count('1') for r in rows) == n
     april = matrix('april', 80, 'passed')
     assert scores(april, 'passed') == dict(bare=11, skill=14, steered=15, claude=14)
     guided, = select(april, arm='steered')
@@ -99,6 +109,8 @@ def verify():
         assert round(sum(float(x['seconds']) for x in block), 2) == float(r['seconds'])
     assert not grouped
     resources = read('resources')
+    studies = {row['study'] for row in totals} | {'all'}
+    assert Counter(row['study'] for row in resources) == Counter(studies)
     for r in resources:
         rows = totals if r['study'] == 'all' else select(totals, study=r['study'])
         for k in ('n', 'finished', 'calls', 'writerTokens', 'selectorTokens', 'cacheRead', 'tokens', 'unmeasured'):
