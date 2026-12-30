@@ -161,6 +161,13 @@ def main():
             assert sum(reminder.values()) == len(reminder) == 48
         if study == 'wheel':
             print('  published release sensitivity:', paired(runs, a, b, 'published'))
+        if study == 'selector':
+            for arm, expected_counts in [('native', (60, 0, 0)), ('matched', (47, 0, 0)),
+                                         ('rotated', (33, 1, 20))]:
+                flags = ('hadRule', 'hadImported', 'incomplete')
+                counts = tuple(sum(vectors(runs, arm, k).values()) for k in flags)
+                assert counts == expected_counts
+                print('  any early rule / imported / incomplete:', arm, counts)
         for writer in 'hs':
             v = paired(runs, a, b, field, writer)
             print(' ', writer, v['left'], 'vs', v['right'], 'of', v['n'])
